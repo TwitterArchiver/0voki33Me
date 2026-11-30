@@ -1,0 +1,294 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1641968587102621696",
+    "conversation_id": "2114430682177085928",
+    "created_at": "2026-10-26T03:49:01.000Z",
+    "display_text_range": [
+      16,
+      36
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T04:49:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114564934839554091"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1971234326785425417",
+          "start": 0,
+          "username": "manbuzaisenlin"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114564934839554091",
+    "in_reply_to_user_id": "1971234326785425417",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114430682177085928",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@manbuzaisenlin 一次吃24g太夸张了吧？！这样有点浪费吧"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 806,
+        "media_key": "3_2114430674933551105",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVf3fwGakAECFOO.jpg",
+        "width": 1320
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1641968587102621696",
+        "conversation_id": "2114430682177085928",
+        "created_at": "2026-10-26T03:49:01.000Z",
+        "display_text_range": [
+          16,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T04:49:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114564934839554091"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1971234326785425417",
+              "start": 0,
+              "username": "manbuzaisenlin"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114564934839554091",
+        "in_reply_to_user_id": "1971234326785425417",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114430682177085928",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@manbuzaisenlin 一次吃24g太夸张了吧？！这样有点浪费吧"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114430674933551105"
+          ]
+        },
+        "author_id": "1971234326785425417",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "5G",
+              "id": "1085628093627195392",
+              "name": "5G"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          }
+        ],
+        "conversation_id": "2114430682177085928",
+        "created_at": "2026-10-25T18:55:33.000Z",
+        "display_text_range": [
+          0,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T19:55:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114430682177085928"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/pJuX7rjBsG",
+              "end": 61,
+              "expanded_url": "https://x.com/manbuzaisenlin/status/2114430682177085928/photo/1",
+              "media_key": "3_2114430674933551105",
+              "start": 38,
+              "url": "https://t.co/pJuX7rjBsG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114430682177085928",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114430674933551105"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 233,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "一次最少吃3-5g 最巅峰5盒橙普一次24g 200g这次又能顶多久呢。。 https://t.co/pJuX7rjBsG"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-04-01T01:00:11.000Z",
+        "description": "只回fo感兴趣的\nNGL https://t.co/Dhfap4dheT\n防炸@0voki33Me2",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 39,
+                "username": "0voki33Me2"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/0voki33me",
+                "end": 36,
+                "expanded_url": "https://ngl.link/0voki33me",
+                "start": 13,
+                "url": "https://t.co/Dhfap4dheT"
+              }
+            ]
+          }
+        },
+        "id": "1641968587102621696",
+        "is_identity_verified": false,
+        "location": "可以叫我静",
+        "most_recent_tweet_id": "2114564934839554091",
+        "name": "4w4y",
+        "pinned_tweet_id": "2112172734927212678",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1641968587102621696/1771696358",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2025267837263380484/sO1VN491_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 918,
+          "following_count": 738,
+          "like_count": 7857,
+          "listed_count": 0,
+          "media_count": 413,
+          "tweet_count": 7904
+        },
+        "url": "",
+        "username": "0voki33Me",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-09-25T15:24:35.000Z",
+        "description": "性别为普瑞巴林",
+        "id": "1971234326785425417",
+        "is_identity_verified": false,
+        "location": "🪦",
+        "most_recent_tweet_id": "2114561978136207668",
+        "name": "乱2.0",
+        "pinned_tweet_id": "2108496946705121330",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1971234326785425417/1759535646",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108813353292615680/b17pco7W_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 161,
+          "following_count": 68,
+          "like_count": 659,
+          "listed_count": 0,
+          "media_count": 59,
+          "tweet_count": 402
+        },
+        "url": "",
+        "username": "manbuzaisenlin",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

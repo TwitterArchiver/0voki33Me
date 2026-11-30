@@ -1,0 +1,238 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1641968587102621696",
+    "conversation_id": "2115215013623513552",
+    "created_at": "2026-10-28T02:59:54.000Z",
+    "display_text_range": [
+      16,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-28T03:59:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115277348794978774"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1715793403307610112",
+          "start": 0,
+          "username": "aichankawaii77"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115277348794978774",
+    "in_reply_to_user_id": "1715793403307610112",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115215013623513552",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@aichankawaii77 戴耳机听歌"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1641968587102621696",
+        "conversation_id": "2115215013623513552",
+        "created_at": "2026-10-28T02:59:54.000Z",
+        "display_text_range": [
+          16,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T03:59:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115277348794978774"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1715793403307610112",
+              "start": 0,
+              "username": "aichankawaii77"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115277348794978774",
+        "in_reply_to_user_id": "1715793403307610112",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115215013623513552",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@aichankawaii77 戴耳机听歌"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1715793403307610112",
+        "conversation_id": "2115215013623513552",
+        "created_at": "2026-10-27T22:52:12.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T23:52:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115215013623513552"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2115215013623513552",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 877,
+          "like_count": 8,
+          "quote_count": 0,
+          "reply_count": 6,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "普瑞怎麼達到內幻效果"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-04-01T01:00:11.000Z",
+        "description": "只回fo感兴趣的\nNGL https://t.co/Dhfap4dheT\n防炸@0voki33Me2",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 39,
+                "username": "0voki33Me2"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/0voki33me",
+                "end": 36,
+                "expanded_url": "https://ngl.link/0voki33me",
+                "start": 13,
+                "url": "https://t.co/Dhfap4dheT"
+              }
+            ]
+          }
+        },
+        "id": "1641968587102621696",
+        "is_identity_verified": false,
+        "location": "可以叫我静",
+        "most_recent_tweet_id": "2115277348794978774",
+        "name": "4w4y",
+        "pinned_tweet_id": "2112172734927212678",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1641968587102621696/1771696358",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2025267837263380484/sO1VN491_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 923,
+          "following_count": 728,
+          "like_count": 7922,
+          "listed_count": 0,
+          "media_count": 414,
+          "tweet_count": 7949
+        },
+        "url": "",
+        "username": "0voki33Me",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-10-21T18:13:31.000Z",
+        "description": "我是芙芙呀 || cn: 曖凜 || 11年/OD/自殘/地雷女/台灣/精神不穩定/抑鬱症/焦慮症/ed/藥物重度依賴 || 不接線下 🚪30 \n要回fo的可以dm我！",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/muttfufu",
+                "end": 23,
+                "expanded_url": "https://t.me/muttfufu",
+                "start": 0,
+                "url": "https://t.co/ewdBMJWLC1"
+              }
+            ]
+          }
+        },
+        "id": "1715793403307610112",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115226985903583376",
+        "name": "✞ₓ 芙芙‧₊˚。",
+        "pinned_tweet_id": "2013527432347680959",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1715793403307610112/1742299625",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2022187570311180289/fMtUIIbo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 980,
+          "following_count": 284,
+          "like_count": 3864,
+          "listed_count": 0,
+          "media_count": 19,
+          "tweet_count": 441
+        },
+        "url": "https://t.co/ewdBMJWLC1",
+        "username": "aichankawaii77",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

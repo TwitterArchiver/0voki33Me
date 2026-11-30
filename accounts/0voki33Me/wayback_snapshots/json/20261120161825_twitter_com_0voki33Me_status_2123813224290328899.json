@@ -1,0 +1,332 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1641968587102621696",
+    "conversation_id": "2123803874805133719",
+    "created_at": "2026-11-20T16:18:25.000Z",
+    "display_text_range": [
+      15,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-20T17:18:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123813224290328899"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1751584887738716160",
+          "start": 0,
+          "username": "8964yekatinez"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123813224290328899",
+    "in_reply_to_user_id": "1751584887738716160",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123803874805133719",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@8964yekatinez 未来再见，一切安好"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2123803713223737344",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXlEOYtbQAAodfZ.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2123803713219530752",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXlEOYsbEAAWbLN.jpg",
+        "width": 1536
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2123803713219559424",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXlEOYsbgAAL66Z.jpg",
+        "width": 2048
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2123803713219530753",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXlEOYsbEAEdcpt.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1641968587102621696",
+        "conversation_id": "2123803874805133719",
+        "created_at": "2026-11-20T16:18:25.000Z",
+        "display_text_range": [
+          15,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T17:18:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123813224290328899"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1751584887738716160",
+              "start": 0,
+              "username": "8964yekatinez"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123813224290328899",
+        "in_reply_to_user_id": "1751584887738716160",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123803874805133719",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@8964yekatinez 未来再见，一切安好"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123803713223737344",
+            "3_2123803713219530752",
+            "3_2123803713219559424",
+            "3_2123803713219530753"
+          ]
+        },
+        "author_id": "1751584887738716160",
+        "conversation_id": "2123803874805133719",
+        "created_at": "2026-11-20T15:41:16.000Z",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T16:41:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123803874805133719"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/sA2AAFGnGa",
+              "end": 65,
+              "expanded_url": "https://x.com/8964yekatinez/status/2123803874805133719/photo/1",
+              "media_key": "3_2123803713223737344",
+              "start": 42,
+              "url": "https://t.co/sA2AAFGnGa"
+            },
+            {
+              "display_url": "pic.x.com/sA2AAFGnGa",
+              "end": 65,
+              "expanded_url": "https://x.com/8964yekatinez/status/2123803874805133719/photo/2",
+              "media_key": "3_2123803713219530752",
+              "start": 42,
+              "url": "https://t.co/sA2AAFGnGa"
+            },
+            {
+              "display_url": "pic.x.com/sA2AAFGnGa",
+              "end": 65,
+              "expanded_url": "https://x.com/8964yekatinez/status/2123803874805133719/photo/3",
+              "media_key": "3_2123803713219559424",
+              "start": 42,
+              "url": "https://t.co/sA2AAFGnGa"
+            },
+            {
+              "display_url": "pic.x.com/sA2AAFGnGa",
+              "end": 65,
+              "expanded_url": "https://x.com/8964yekatinez/status/2123803874805133719/photo/4",
+              "media_key": "3_2123803713219530753",
+              "start": 42,
+              "url": "https://t.co/sA2AAFGnGa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123803874805133719",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123803713223737344"
+          },
+          {
+            "media_key": "3_2123803713219530752"
+          },
+          {
+            "media_key": "3_2123803713219559424"
+          },
+          {
+            "media_key": "3_2123803713219530753"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 126,
+          "like_count": 7,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "人生有梦各自精彩\n个人原因账号无限停用，即将严肃卸载此软件\n有朋自远方来，又赴远方 https://t.co/sA2AAFGnGa"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-04-01T01:00:11.000Z",
+        "description": "只回fo感兴趣的\nNGL https://t.co/Dhfap4dheT\n防炸@0voki33Me2",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 39,
+                "username": "0voki33Me2"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/0voki33me",
+                "end": 36,
+                "expanded_url": "https://ngl.link/0voki33me",
+                "start": 13,
+                "url": "https://t.co/Dhfap4dheT"
+              }
+            ]
+          }
+        },
+        "id": "1641968587102621696",
+        "is_identity_verified": false,
+        "location": "可以叫我静",
+        "most_recent_tweet_id": "2123813224290328899",
+        "name": "4w4y",
+        "pinned_tweet_id": "2112172734927212678",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1641968587102621696/1771696358",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2025267837263380484/sO1VN491_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 935,
+          "following_count": 737,
+          "like_count": 8241,
+          "listed_count": 0,
+          "media_count": 429,
+          "tweet_count": 8302
+        },
+        "url": "",
+        "username": "0voki33Me",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-01-28T12:36:02.000Z",
+        "description": "=怜\n\n逃生舱@emiri7_/@yu_huacs2",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 7,
+                "username": "emiri7_"
+              },
+              {
+                "end": 26,
+                "start": 16,
+                "username": "yu_huacs2"
+              }
+            ]
+          }
+        },
+        "id": "1751584887738716160",
+        "is_identity_verified": false,
+        "location": "宇宙",
+        "most_recent_tweet_id": "2123803874805133719",
+        "name": "emrio",
+        "pinned_tweet_id": "1884115787520303208",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1751584887738716160/1738253616",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2094416877628084225/RBK_z4FR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 520,
+          "following_count": 304,
+          "like_count": 1810,
+          "listed_count": 1,
+          "media_count": 90,
+          "tweet_count": 2019
+        },
+        "url": "",
+        "username": "8964yekatinez",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

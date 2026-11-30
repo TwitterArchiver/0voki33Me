@@ -1,0 +1,264 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1641968587102621696",
+    "conversation_id": "2119978678449037624",
+    "created_at": "2026-11-10T04:03:11.000Z",
+    "display_text_range": [
+      9,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T05:03:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120004316245438633"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "2069070871088803840",
+          "start": 0,
+          "username": "ib3t1gg"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120004316245438633",
+    "in_reply_to_user_id": "2069070871088803840",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119978678449037624",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ib3t1gg 翻出来看片的"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1641968587102621696",
+        "conversation_id": "2119978678449037624",
+        "created_at": "2026-11-10T04:03:11.000Z",
+        "display_text_range": [
+          9,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T05:03:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120004316245438633"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2069070871088803840",
+              "start": 0,
+              "username": "ib3t1gg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120004316245438633",
+        "in_reply_to_user_id": "2069070871088803840",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119978678449037624",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ib3t1gg 翻出来看片的"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2069070871088803840",
+        "conversation_id": "2119978678449037624",
+        "created_at": "2026-11-10T02:21:18.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T03:21:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119978678449037624"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/djr916978/stat…",
+              "end": 35,
+              "expanded_url": "https://twitter.com/djr916978/status/2119928529613930639",
+              "start": 12,
+              "url": "https://t.co/F6HkIhDsii"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119978678449037624",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 243,
+          "like_count": 8,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119928529613930639",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "为何墙外还有这种评论。 https://t.co/F6HkIhDsii"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-04-01T01:00:11.000Z",
+        "description": "只回fo感兴趣的\nNGL https://t.co/Dhfap4dheT\n防炸@0voki33Me2",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 39,
+                "username": "0voki33Me2"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/0voki33me",
+                "end": 36,
+                "expanded_url": "https://ngl.link/0voki33me",
+                "start": 13,
+                "url": "https://t.co/Dhfap4dheT"
+              }
+            ]
+          }
+        },
+        "id": "1641968587102621696",
+        "is_identity_verified": false,
+        "location": "可以叫我静",
+        "most_recent_tweet_id": "2120004316245438633",
+        "name": "4w4y",
+        "pinned_tweet_id": "2112172734927212678",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1641968587102621696/1771696358",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2025267837263380484/sO1VN491_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 933,
+          "following_count": 733,
+          "like_count": 8131,
+          "listed_count": 0,
+          "media_count": 419,
+          "tweet_count": 8115
+        },
+        "url": "",
+        "username": "0voki33Me",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-22T14:58:20.000Z",
+        "description": "bi。我是昕雪。@9wvyi这个号不怎么用了。\n私信随缘回。我都会看但是有的不想回。\n不看几把",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 8,
+                "username": "9wvyi"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xinxue2",
+                "end": 23,
+                "expanded_url": "https://ngl.link/xinxue2",
+                "start": 0,
+                "url": "https://t.co/NALk5sJvvq"
+              }
+            ]
+          }
+        },
+        "id": "2069070871088803840",
+        "is_identity_verified": false,
+        "location": "你的身边",
+        "most_recent_tweet_id": "2119978678449037624",
+        "name": "说清楚就不可爱了",
+        "pinned_tweet_id": "2082828757761765458",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2069070871088803840/1785071238",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2081365694541975552/nMJcGiep_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 333,
+          "following_count": 109,
+          "like_count": 13392,
+          "listed_count": 0,
+          "media_count": 168,
+          "tweet_count": 2007
+        },
+        "url": "https://t.co/NALk5sJvvq",
+        "username": "ib3t1gg",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

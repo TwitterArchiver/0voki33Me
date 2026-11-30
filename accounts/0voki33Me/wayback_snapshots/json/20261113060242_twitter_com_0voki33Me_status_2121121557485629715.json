@@ -1,0 +1,281 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1641968587102621696",
+    "conversation_id": "2121112109862056286",
+    "created_at": "2026-11-13T06:02:42.000Z",
+    "display_text_range": [
+      13,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T07:02:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121121557485629715"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2108201065019789312",
+          "start": 0,
+          "username": "hujisheng05"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121121557485629715",
+    "in_reply_to_user_id": "2108201065019789312",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121112109862056286",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@hujisheng05 *躲在角落*"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1200,
+        "media_key": "3_2121112098428313600",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW-0NyOaYAAP65J.jpg",
+        "width": 1200
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1641968587102621696",
+        "conversation_id": "2121112109862056286",
+        "created_at": "2026-11-13T06:02:42.000Z",
+        "display_text_range": [
+          13,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T07:02:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121121557485629715"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2108201065019789312",
+              "start": 0,
+              "username": "hujisheng05"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121121557485629715",
+        "in_reply_to_user_id": "2108201065019789312",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121112109862056286",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@hujisheng05 *躲在角落*"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121112098428313600"
+          ]
+        },
+        "author_id": "2108201065019789312",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2121112109862056286",
+        "created_at": "2026-11-13T05:25:10.000Z",
+        "display_text_range": [
+          0,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T06:25:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121112109862056286"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/DOLLsMgLzo",
+              "end": 42,
+              "expanded_url": "https://x.com/hujisheng05/status/2121112109862056286/photo/1",
+              "media_key": "3_2121112098428313600",
+              "start": 19,
+              "url": "https://t.co/DOLLsMgLzo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121112109862056286",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2121112098428313600"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 118,
+          "like_count": 10,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "玩了这个˚*̥(∗*⁰͈꒨⁰͈)*̥ https://t.co/DOLLsMgLzo"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-04-01T01:00:11.000Z",
+        "description": "只回fo感兴趣的\nNGL https://t.co/Dhfap4dheT\n防炸@0voki33Me2",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 39,
+                "username": "0voki33Me2"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/0voki33me",
+                "end": 36,
+                "expanded_url": "https://ngl.link/0voki33me",
+                "start": 13,
+                "url": "https://t.co/Dhfap4dheT"
+              }
+            ]
+          }
+        },
+        "id": "1641968587102621696",
+        "is_identity_verified": false,
+        "location": "可以叫我静",
+        "most_recent_tweet_id": "2121121557485629715",
+        "name": "4w4y",
+        "pinned_tweet_id": "2112172734927212678",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1641968587102621696/1771696358",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2025267837263380484/sO1VN491_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 933,
+          "following_count": 736,
+          "like_count": 8186,
+          "listed_count": 0,
+          "media_count": 423,
+          "tweet_count": 8201
+        },
+        "url": "",
+        "username": "0voki33Me",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-08T14:22:25.000Z",
+        "description": "我是菜菜，主号@nanahime1cpc 又被封了，夺舍了槲寄生老师🥹💖寻回互关中！｜od自伤｜傻福精神病休学中｜一般路过同人女oc人｜阿普仙人｜感谢相遇感谢认识｜直fo是喜欢你。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 7,
+                "username": "nanahime1cpc"
+              }
+            ]
+          }
+        },
+        "id": "2108201065019789312",
+        "is_identity_verified": false,
+        "location": "槲寄生",
+        "most_recent_tweet_id": "2121112109862056286",
+        "name": "菜菜警官6.0（夺舍版）",
+        "pinned_tweet_id": "2115415002366824954",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2108201065019789312/1794480757",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114035727067713536/TnvsSpv__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 539,
+          "following_count": 380,
+          "like_count": 1944,
+          "listed_count": 1,
+          "media_count": 37,
+          "tweet_count": 509
+        },
+        "url": "",
+        "username": "hujisheng05",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

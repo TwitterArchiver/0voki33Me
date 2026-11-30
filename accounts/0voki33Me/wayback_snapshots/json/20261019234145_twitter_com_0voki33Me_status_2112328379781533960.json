@@ -1,0 +1,285 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2112328371720060928",
+        "3_2112328371766210560"
+      ]
+    },
+    "author_id": "1641968587102621696",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2112328379781533960",
+    "created_at": "2026-10-19T23:41:45.000Z",
+    "display_text_range": [
+      0,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-20T00:41:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2112328379781533960"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "description": "NGL: Anonymous Q&A",
+          "display_url": "ngl.link/0voki33me",
+          "end": 23,
+          "expanded_url": "https://ngl.link/0voki33me",
+          "images": [
+            {
+              "height": 785,
+              "url": "https://pbs.twimg.com/news_img/2110319217878929410/44GTxM2R?format=jpg&name=orig",
+              "width": 1500
+            },
+            {
+              "height": 150,
+              "url": "https://pbs.twimg.com/news_img/2110319217878929410/44GTxM2R?format=jpg&name=150x150",
+              "width": 150
+            }
+          ],
+          "start": 0,
+          "status": 200,
+          "title": "@0voki33me: Send me anonymous messages!",
+          "unwound_url": "https://ngl.link/0voki33me",
+          "url": "https://t.co/cHdcY0vVks"
+        },
+        {
+          "display_url": "pic.x.com/yhiVQtdk11",
+          "end": 47,
+          "expanded_url": "https://x.com/0voki33Me/status/2112328379781533960/photo/1",
+          "media_key": "3_2112328371720060928",
+          "start": 24,
+          "url": "https://t.co/yhiVQtdk11"
+        },
+        {
+          "display_url": "pic.x.com/yhiVQtdk11",
+          "end": 47,
+          "expanded_url": "https://x.com/0voki33Me/status/2112328379781533960/photo/1",
+          "media_key": "3_2112328371766210560",
+          "start": 24,
+          "url": "https://t.co/yhiVQtdk11"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112328379781533960",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2112328371720060928"
+      },
+      {
+        "media_key": "3_2112328371766210560"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "https://t.co/cHdcY0vVks https://t.co/yhiVQtdk11"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2112328371720060928",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVB_dmVagAAtr6S.jpg",
+        "width": 945
+      },
+      {
+        "height": 1152,
+        "media_key": "3_2112328371766210560",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVB_dmgasAAQOj6.jpg",
+        "width": 1152
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112328371720060928",
+            "3_2112328371766210560"
+          ]
+        },
+        "author_id": "1641968587102621696",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2112328379781533960",
+        "created_at": "2026-10-19T23:41:45.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T00:41:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112328379781533960"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "NGL: Anonymous Q&A",
+              "display_url": "ngl.link/0voki33me",
+              "end": 23,
+              "expanded_url": "https://ngl.link/0voki33me",
+              "images": [
+                {
+                  "height": 785,
+                  "url": "https://pbs.twimg.com/news_img/2110319217878929410/44GTxM2R?format=jpg&name=orig",
+                  "width": 1500
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2110319217878929410/44GTxM2R?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 0,
+              "status": 200,
+              "title": "@0voki33me: Send me anonymous messages!",
+              "unwound_url": "https://ngl.link/0voki33me",
+              "url": "https://t.co/cHdcY0vVks"
+            },
+            {
+              "display_url": "pic.x.com/yhiVQtdk11",
+              "end": 47,
+              "expanded_url": "https://x.com/0voki33Me/status/2112328379781533960/photo/1",
+              "media_key": "3_2112328371720060928",
+              "start": 24,
+              "url": "https://t.co/yhiVQtdk11"
+            },
+            {
+              "display_url": "pic.x.com/yhiVQtdk11",
+              "end": 47,
+              "expanded_url": "https://x.com/0voki33Me/status/2112328379781533960/photo/1",
+              "media_key": "3_2112328371766210560",
+              "start": 24,
+              "url": "https://t.co/yhiVQtdk11"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112328379781533960",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2112328371720060928"
+          },
+          {
+            "media_key": "3_2112328371766210560"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/cHdcY0vVks https://t.co/yhiVQtdk11"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-04-01T01:00:11.000Z",
+        "description": "只回fo感兴趣的\nNGL https://t.co/Dhfap4dheT\n防炸@0voki33Me2",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 39,
+                "username": "0voki33Me2"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/0voki33me",
+                "end": 36,
+                "expanded_url": "https://ngl.link/0voki33me",
+                "start": 13,
+                "url": "https://t.co/Dhfap4dheT"
+              }
+            ]
+          }
+        },
+        "id": "1641968587102621696",
+        "is_identity_verified": false,
+        "location": "可以叫我静",
+        "most_recent_tweet_id": "2112328379781533960",
+        "name": "4w4y",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1641968587102621696/1771696358",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2025267837263380484/sO1VN491_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 903,
+          "following_count": 838,
+          "like_count": 7750,
+          "listed_count": 0,
+          "media_count": 406,
+          "tweet_count": 7804
+        },
+        "url": "",
+        "username": "0voki33Me",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

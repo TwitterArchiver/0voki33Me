@@ -1,0 +1,295 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1641968587102621696",
+    "conversation_id": "2116035168091963695",
+    "created_at": "2026-10-30T05:11:12.000Z",
+    "display_text_range": [
+      0,
+      57
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-30T06:11:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2116035168091963695"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/sdjz327/status…",
+          "end": 81,
+          "expanded_url": "https://twitter.com/sdjz327/status/2115850784122323237",
+          "start": 58,
+          "url": "https://t.co/fCoM9Pg9sY"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116035168091963695",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115850784122323237",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我真的感觉他惨得一批，明明对中国这么友好却这样被背刺，他也没说错啥，墙内甚至不知道他究竟说了些什么，反正墙倒众人推 https://t.co/fCoM9Pg9sY"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 995,
+        "media_key": "3_2115850761905090560",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV0DDsUXsAAMJpS.jpg",
+        "width": 959
+      },
+      {
+        "height": 1295,
+        "media_key": "3_2115850763041693696",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV0DDwjW4AAFXBW.jpg",
+        "width": 1206
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2115850763075256320",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV0DDwrXAAAnVX2.jpg",
+        "width": 1054
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1641968587102621696",
+        "conversation_id": "2116035168091963695",
+        "created_at": "2026-10-30T05:11:12.000Z",
+        "display_text_range": [
+          0,
+          57
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T06:11:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116035168091963695"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/sdjz327/status…",
+              "end": 81,
+              "expanded_url": "https://twitter.com/sdjz327/status/2115850784122323237",
+              "start": 58,
+              "url": "https://t.co/fCoM9Pg9sY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116035168091963695",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115850784122323237",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我真的感觉他惨得一批，明明对中国这么友好却这样被背刺，他也没说错啥，墙内甚至不知道他究竟说了些什么，反正墙倒众人推 https://t.co/fCoM9Pg9sY"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115850761905090560",
+            "3_2115850763041693696",
+            "3_2115850763075256320"
+          ]
+        },
+        "author_id": "2094384247700156417",
+        "conversation_id": "2115850784122323237",
+        "created_at": "2026-10-29T16:58:32.000Z",
+        "display_text_range": [
+          0,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T17:58:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115850784122323237"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/JvxwsdFqTf",
+              "end": 56,
+              "expanded_url": "https://x.com/sdjz327/status/2115850784122323237/photo/1",
+              "media_key": "3_2115850761905090560",
+              "start": 33,
+              "url": "https://t.co/JvxwsdFqTf"
+            },
+            {
+              "display_url": "pic.x.com/JvxwsdFqTf",
+              "end": 56,
+              "expanded_url": "https://x.com/sdjz327/status/2115850784122323237/photo/1",
+              "media_key": "3_2115850763041693696",
+              "start": 33,
+              "url": "https://t.co/JvxwsdFqTf"
+            },
+            {
+              "display_url": "pic.x.com/JvxwsdFqTf",
+              "end": 56,
+              "expanded_url": "https://x.com/sdjz327/status/2115850784122323237/photo/1",
+              "media_key": "3_2115850763075256320",
+              "start": 33,
+              "url": "https://t.co/JvxwsdFqTf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115850784122323237",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2115850761905090560"
+          },
+          {
+            "media_key": "3_2115850763041693696"
+          },
+          {
+            "media_key": "3_2115850763075256320"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 102,
+          "impression_count": 64895,
+          "like_count": 2476,
+          "quote_count": 8,
+          "reply_count": 42,
+          "retweet_count": 104
+        },
+        "reply_settings": "everyone",
+        "text": "你们还希望一个法国人怎么做才能承认他真的对中国很友好？😭😭😭😭😭 https://t.co/JvxwsdFqTf"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-04-01T01:00:11.000Z",
+        "description": "只回fo感兴趣的\nNGL https://t.co/Dhfap4dheT\n防炸@0voki33Me2",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 39,
+                "username": "0voki33Me2"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/0voki33me",
+                "end": 36,
+                "expanded_url": "https://ngl.link/0voki33me",
+                "start": 13,
+                "url": "https://t.co/Dhfap4dheT"
+              }
+            ]
+          }
+        },
+        "id": "1641968587102621696",
+        "is_identity_verified": false,
+        "location": "可以叫我静",
+        "most_recent_tweet_id": "2116035168091963695",
+        "name": "4w4y",
+        "pinned_tweet_id": "2112172734927212678",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1641968587102621696/1771696358",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2025267837263380484/sO1VN491_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 928,
+          "following_count": 729,
+          "like_count": 7963,
+          "listed_count": 0,
+          "media_count": 416,
+          "tweet_count": 7974
+        },
+        "url": "",
+        "username": "0voki33Me",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-31T11:18:53.000Z",
+        "description": "",
+        "id": "2094384247700156417",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116008602796265796",
+        "name": "E",
+        "pinned_tweet_id": "2115816928145002745",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2094384247700156417/1792728153",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2094384568874749952/5E2fzYr0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 25,
+          "following_count": 13,
+          "like_count": 2041,
+          "listed_count": 0,
+          "media_count": 3,
+          "tweet_count": 74
+        },
+        "url": "",
+        "username": "sdjz327",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

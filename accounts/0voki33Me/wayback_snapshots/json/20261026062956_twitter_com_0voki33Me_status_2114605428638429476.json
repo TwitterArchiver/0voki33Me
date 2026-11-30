@@ -1,0 +1,346 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1641968587102621696",
+    "conversation_id": "2114528057541246981",
+    "created_at": "2026-10-26T06:29:56.000Z",
+    "display_text_range": [
+      17,
+      82
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T07:29:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114605428638429476"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1689496186233802753",
+          "start": 0,
+          "username": "Texan_Charthoid"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114605428638429476",
+    "in_reply_to_user_id": "1689496186233802753",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114528057541246981",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Texan_Charthoid 屏幕背后的你都不知道是一副什么鬼样子，哪里来的脸辱骂别人用心做的妆造😅你管别人的化妆方式是怎么样，至少人家为爱发电了，你们一群傻逼"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1641968587102621696",
+        "conversation_id": "2114528057541246981",
+        "created_at": "2026-10-26T06:29:56.000Z",
+        "display_text_range": [
+          17,
+          82
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T07:29:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114605428638429476"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1689496186233802753",
+              "start": 0,
+              "username": "Texan_Charthoid"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114605428638429476",
+        "in_reply_to_user_id": "1689496186233802753",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114528057541246981",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Texan_Charthoid 屏幕背后的你都不知道是一副什么鬼样子，哪里来的脸辱骂别人用心做的妆造😅你管别人的化妆方式是怎么样，至少人家为爱发电了，你们一群傻逼"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1689496186233802753",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1397698182792896513",
+              "name": "Girls und Panzer"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839543165002506240",
+              "name": "Anime"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1397698182792896513",
+              "name": "Girls und Panzer"
+            }
+          }
+        ],
+        "conversation_id": "2114528057541246981",
+        "created_at": "2026-10-26T01:22:29.000Z",
+        "display_text_range": [
+          0,
+          65
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T02:22:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114528057541246981"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/8964_Y/status/…",
+              "end": 89,
+              "expanded_url": "https://twitter.com/8964_Y/status/2114288076096933992",
+              "start": 66,
+              "url": "https://t.co/gkd3roRlKI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114528057541246981",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 324,
+          "impression_count": 169466,
+          "like_count": 2404,
+          "quote_count": 32,
+          "reply_count": 68,
+          "retweet_count": 35
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114288076096933992",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "Why do asian cosplayers do that shit with their eyes it's so ugly https://t.co/gkd3roRlKI"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-04-01T01:00:11.000Z",
+        "description": "只回fo感兴趣的\nNGL https://t.co/Dhfap4dheT\n防炸@0voki33Me2",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 39,
+                "username": "0voki33Me2"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/0voki33me",
+                "end": 36,
+                "expanded_url": "https://ngl.link/0voki33me",
+                "start": 13,
+                "url": "https://t.co/Dhfap4dheT"
+              }
+            ]
+          }
+        },
+        "id": "1641968587102621696",
+        "is_identity_verified": false,
+        "location": "可以叫我静",
+        "most_recent_tweet_id": "2114605428638429476",
+        "name": "4w4y",
+        "pinned_tweet_id": "2112172734927212678",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1641968587102621696/1771696358",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2025267837263380484/sO1VN491_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 918,
+          "following_count": 738,
+          "like_count": 7862,
+          "listed_count": 0,
+          "media_count": 413,
+          "tweet_count": 7907
+        },
+        "url": "",
+        "username": "0voki33Me",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-08-10T04:37:40.000Z",
+        "description": "Hello my name is Charthoid I like anime and video games and I've been sober for 21 years.\n@charthoid6's twin brother",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 101,
+                "start": 90,
+                "username": "charthoid6"
+              }
+            ]
+          }
+        },
+        "id": "1689496186233802753",
+        "is_identity_verified": false,
+        "location": "Confederate States of America",
+        "most_recent_tweet_id": "2114602624549097759",
+        "name": "Charthoid²",
+        "pinned_tweet_id": "2105719039519502523",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1689496186233802753/1789096670",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114556332451774464/IHDsRJfJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 196,
+          "following_count": 198,
+          "like_count": 18275,
+          "listed_count": 0,
+          "media_count": 185,
+          "tweet_count": 1049
+        },
+        "url": "",
+        "username": "Texan_Charthoid",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

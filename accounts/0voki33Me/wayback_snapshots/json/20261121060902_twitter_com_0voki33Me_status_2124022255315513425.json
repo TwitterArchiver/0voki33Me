@@ -1,0 +1,225 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1641968587102621696",
+    "conversation_id": "2123912158815965595",
+    "created_at": "2026-11-21T06:09:02.000Z",
+    "display_text_range": [
+      15,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T07:09:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124022255315513425"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2113592456377958400",
+          "start": 0,
+          "username": "Amechan1alter"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124022255315513425",
+    "in_reply_to_user_id": "2113592456377958400",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123912158815965595",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Amechan1alter 永远爱着你！"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1641968587102621696",
+        "conversation_id": "2123912158815965595",
+        "created_at": "2026-11-21T06:09:02.000Z",
+        "display_text_range": [
+          15,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T07:09:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124022255315513425"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2113592456377958400",
+              "start": 0,
+              "username": "Amechan1alter"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124022255315513425",
+        "in_reply_to_user_id": "2113592456377958400",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123912158815965595",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Amechan1alter 永远爱着你！"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2113592456377958400",
+        "conversation_id": "2123912158815965595",
+        "created_at": "2026-11-20T22:51:33.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T23:51:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123912158815965595"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2123912158815965595",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 397,
+          "like_count": 27,
+          "quote_count": 0,
+          "reply_count": 8,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我爱着大家哦，永远"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-04-01T01:00:11.000Z",
+        "description": "只回fo感兴趣的\nNGL https://t.co/Dhfap4dheT\n防炸@0voki33Me2",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 39,
+                "username": "0voki33Me2"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/0voki33me",
+                "end": 36,
+                "expanded_url": "https://ngl.link/0voki33me",
+                "start": 13,
+                "url": "https://t.co/Dhfap4dheT"
+              }
+            ]
+          }
+        },
+        "id": "1641968587102621696",
+        "is_identity_verified": false,
+        "location": "可以叫我静",
+        "most_recent_tweet_id": "2124022255315513425",
+        "name": "4w4y",
+        "pinned_tweet_id": "2112172734927212678",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1641968587102621696/1771696358",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2025267837263380484/sO1VN491_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 935,
+          "following_count": 737,
+          "like_count": 8246,
+          "listed_count": 0,
+          "media_count": 429,
+          "tweet_count": 8309
+        },
+        "url": "",
+        "username": "0voki33Me",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-23T11:28:06.000Z",
+        "description": "早以逝去之人，早已宽恕之罪\n互关寻回\n脑叶公司ba | 绫主 | 黑红紫绿巧莲",
+        "id": "2113592456377958400",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123939814076825744",
+        "name": "雨鈴3.0",
+        "pinned_tweet_id": "2120447468936868346",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2113592456377958400/1794389466",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120449220042006528/KZuH2akJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 180,
+          "following_count": 199,
+          "like_count": 1634,
+          "listed_count": 2,
+          "media_count": 26,
+          "tweet_count": 354
+        },
+        "url": "",
+        "username": "Amechan1alter",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

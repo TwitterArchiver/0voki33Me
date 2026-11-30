@@ -1,0 +1,304 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1641968587102621696",
+    "conversation_id": "2114936232556007663",
+    "created_at": "2026-10-27T07:55:09.000Z",
+    "display_text_range": [
+      21,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-27T08:55:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114989262076797074"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 6,
+          "id": "1479082118",
+          "start": 0,
+          "username": "3y4y7"
+        },
+        {
+          "end": 20,
+          "id": "1956350631981236224",
+          "start": 7,
+          "username": "nerorel_1330"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114989262076797074",
+    "in_reply_to_user_id": "1479082118",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114936232556007663",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@3y4y7 @nerorel_1330 蹲蹲"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1641968587102621696",
+        "conversation_id": "2114936232556007663",
+        "created_at": "2026-10-27T07:55:09.000Z",
+        "display_text_range": [
+          21,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T08:55:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114989262076797074"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 6,
+              "id": "1479082118",
+              "start": 0,
+              "username": "3y4y7"
+            },
+            {
+              "end": 20,
+              "id": "1956350631981236224",
+              "start": 7,
+              "username": "nerorel_1330"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114989262076797074",
+        "in_reply_to_user_id": "1479082118",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114936232556007663",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@3y4y7 @nerorel_1330 蹲蹲"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1479082118",
+        "conversation_id": "2114936232556007663",
+        "created_at": "2026-10-27T04:24:26.000Z",
+        "display_text_range": [
+          0,
+          94
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T05:24:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114936232556007663"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2114936232556007663",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 643,
+          "like_count": 19,
+          "quote_count": 1,
+          "reply_count": 25,
+          "retweet_count": 23
+        },
+        "reply_settings": "everyone",
+        "text": "急聘一名 推销员一名（负责推广）\n工资一个月大概在❤️1-3k❤️左右\n顺便发个抽奖 27号 00:00点开奖\nroll出：⚠️20盒橙普⚠️\n-转发-关注-评论\n💗参与抽奖💗\n有能力优先"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-04-01T01:00:11.000Z",
+        "description": "只回fo感兴趣的\nNGL https://t.co/Dhfap4dheT\n防炸@0voki33Me2",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 39,
+                "username": "0voki33Me2"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/0voki33me",
+                "end": 36,
+                "expanded_url": "https://ngl.link/0voki33me",
+                "start": 13,
+                "url": "https://t.co/Dhfap4dheT"
+              }
+            ]
+          }
+        },
+        "id": "1641968587102621696",
+        "is_identity_verified": false,
+        "location": "可以叫我静",
+        "most_recent_tweet_id": "2114989262076797074",
+        "name": "4w4y",
+        "pinned_tweet_id": "2112172734927212678",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1641968587102621696/1771696358",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2025267837263380484/sO1VN491_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 921,
+          "following_count": 729,
+          "like_count": 7905,
+          "listed_count": 0,
+          "media_count": 414,
+          "tweet_count": 7936
+        },
+        "url": "",
+        "username": "0voki33Me",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2013-06-03T07:20:10.000Z",
+        "description": "药物重度依赖💊/Dxm/普瑞/Bron在售/\n无特殊情况三天内发货/禁止使用任何含有化学物质添加剂进行虚假售货/-双相-重度抑郁-重焦-\n下单私信 价格公道telegram：@L4y87_qwe1频道下",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 98,
+                "start": 87,
+                "username": "L4y87_qwe1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+OkpyfQRbKMcyN…",
+                "end": 23,
+                "expanded_url": "https://t.me/+OkpyfQRbKMcyNTY1",
+                "start": 0,
+                "url": "https://t.co/mT9XV2BLAJ"
+              }
+            ]
+          }
+        },
+        "id": "1479082118",
+        "is_identity_verified": false,
+        "location": "我在地狱的尽头等着你",
+        "most_recent_tweet_id": "2114936232556007663",
+        "name": "下坠坠（普瑞在售）",
+        "pinned_tweet_id": "2112926625612648894",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1479082118/1793075429",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114937694560440321/ZVIzgasz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 246,
+          "following_count": 146,
+          "like_count": 70,
+          "listed_count": 0,
+          "media_count": 20,
+          "tweet_count": 138
+        },
+        "url": "https://t.co/mT9XV2BLAJ",
+        "username": "3y4y7",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-15T13:42:02.000Z",
+        "description": "05/顺女/LGBTQ+🌈友好/💊🚬💉/日常/键政\n主要是发些碎碎念，实际上备忘录躺着一大堆话\n传播药理知识，追求健康生活\n小号@HeJiaLeehh\nhttps://t.co/K8YxMOq4o7",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 75,
+                "start": 64,
+                "username": "HeJiaLeehh"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/nerorel_1330",
+                "end": 99,
+                "expanded_url": "https://ngl.link/nerorel_1330",
+                "start": 76,
+                "url": "https://t.co/K8YxMOq4o7"
+              }
+            ]
+          }
+        },
+        "id": "1956350631981236224",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114971948254208377",
+        "name": "伊藤",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1956350631981236224/1789645952",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100601519473381377/TVnRNHdJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 390,
+          "following_count": 226,
+          "like_count": 1121,
+          "listed_count": 0,
+          "media_count": 29,
+          "tweet_count": 539
+        },
+        "url": "",
+        "username": "nerorel_1330",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

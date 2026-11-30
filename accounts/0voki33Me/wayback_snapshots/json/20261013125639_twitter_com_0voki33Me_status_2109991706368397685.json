@@ -1,0 +1,340 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "7_1806145200714035201"
+      ],
+      "media_source_tweet_id": [
+        "1806145315604451413"
+      ]
+    },
+    "author_id": "1641968587102621696",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2109991706368397685",
+    "created_at": "2026-10-13T12:56:39.000Z",
+    "display_text_range": [
+      0,
+      71
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-13T13:56:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109991706368397685"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1791680100343119873",
+          "start": 3,
+          "username": "huntkcal"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/lcGZEbGXcW",
+          "end": 71,
+          "expanded_url": "https://x.com/huntkcal/status/1806145315604451413/video/1",
+          "media_key": "7_1806145200714035201",
+          "start": 48,
+          "url": "https://t.co/lcGZEbGXcW"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109991706368397685",
+    "lang": "pt",
+    "media_metadata": [
+      {
+        "media_key": "7_1806145200714035201"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1487
+    },
+    "referenced_tweets": [
+      {
+        "id": "1806145315604451413",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @huntkcal: \"te odeio\" \n\nminha humilde reação https://t.co/lcGZEbGXcW"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 19882,
+        "height": 720,
+        "media_key": "7_1806145200714035201",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1806145200714035201/pu/img/YaE9VGQVxYTRpcWL.jpg",
+        "public_metrics": {
+          "view_count": 26156
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1806145200714035201/pu/vid/avc1/324x270/DOoU1Y7Gn6hXcyKj.mp4?tag=12"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1806145200714035201/pu/vid/avc1/432x360/LZqc_aCmM3tRFkIz.mp4?tag=12"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1806145200714035201/pu/vid/avc1/864x720/WoWUUr82cO4y0p69.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/1806145200714035201/pu/pl/KKWI0LbihhzbT2qW.m3u8?tag=12"
+          }
+        ],
+        "width": 864
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "7_1806145200714035201"
+          ],
+          "media_source_tweet_id": [
+            "1806145315604451413"
+          ]
+        },
+        "author_id": "1641968587102621696",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2109991706368397685",
+        "created_at": "2026-10-13T12:56:39.000Z",
+        "display_text_range": [
+          0,
+          71
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T13:56:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109991706368397685"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1791680100343119873",
+              "start": 3,
+              "username": "huntkcal"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/lcGZEbGXcW",
+              "end": 71,
+              "expanded_url": "https://x.com/huntkcal/status/1806145315604451413/video/1",
+              "media_key": "7_1806145200714035201",
+              "start": 48,
+              "url": "https://t.co/lcGZEbGXcW"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109991706368397685",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "7_1806145200714035201"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1487
+        },
+        "referenced_tweets": [
+          {
+            "id": "1806145315604451413",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @huntkcal: \"te odeio\" \n\nminha humilde reação https://t.co/lcGZEbGXcW"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "7_1806145200714035201"
+          ]
+        },
+        "author_id": "1791680100343119873",
+        "conversation_id": "1806145315604451413",
+        "created_at": "2024-06-27T01:59:34.000Z",
+        "display_text_range": [
+          0,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2024-06-27T02:59:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "1806145315604451413"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/lcGZEbGXcW",
+              "end": 57,
+              "expanded_url": "https://x.com/huntkcal/status/1806145315604451413/video/1",
+              "media_key": "7_1806145200714035201",
+              "start": 34,
+              "url": "https://t.co/lcGZEbGXcW"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1806145315604451413",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "7_1806145200714035201"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 1584,
+          "impression_count": 52593,
+          "like_count": 6054,
+          "quote_count": 22,
+          "reply_count": 82,
+          "retweet_count": 1487
+        },
+        "reply_settings": "everyone",
+        "text": "\"te odeio\" \n\nminha humilde reação https://t.co/lcGZEbGXcW"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-04-01T01:00:11.000Z",
+        "description": "只回fo感兴趣的",
+        "id": "1641968587102621696",
+        "is_identity_verified": false,
+        "location": "可以叫我静",
+        "most_recent_tweet_id": "2109991706368397685",
+        "name": "4w4y",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1641968587102621696/1771696358",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2025267837263380484/sO1VN491_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 879,
+          "following_count": 1134,
+          "like_count": 7567,
+          "listed_count": 0,
+          "media_count": 392,
+          "tweet_count": 7670
+        },
+        "url": "",
+        "username": "0voki33Me",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-05-18T04:00:21.000Z",
+        "description": "@huntkcal is temporarily unavailable because it violates the X Hateful Profile policy.",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "Hateful Profile",
+                "end": 78,
+                "expanded_url": "https://help.x.com/en/rules-and-policies/hateful-conduct-policy",
+                "start": 63,
+                "url": "https://help.x.com/en/rules-and-policies/hateful-conduct-policy"
+              }
+            ]
+          }
+        },
+        "id": "1791680100343119873",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2048230650004607321",
+        "name": "",
+        "pinned_tweet_id": "1880413366797406682",
+        "profile_banner_url": "",
+        "profile_image_url": "",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2465,
+          "following_count": 467,
+          "like_count": 602,
+          "listed_count": 6,
+          "media_count": 62,
+          "tweet_count": 863
+        },
+        "username": "huntkcal",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

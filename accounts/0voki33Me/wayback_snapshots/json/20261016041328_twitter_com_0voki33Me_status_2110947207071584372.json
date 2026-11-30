@@ -1,0 +1,287 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1641968587102621696",
+    "conversation_id": "2110947207071584372",
+    "created_at": "2026-10-16T04:13:28.000Z",
+    "display_text_range": [
+      0,
+      1
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T05:13:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2110947207071584372"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/orange6699166/…",
+          "end": 25,
+          "expanded_url": "https://twitter.com/orange6699166/status/2110767243814687078",
+          "start": 2,
+          "url": "https://t.co/BzTP8DGwBX"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110947207071584372",
+    "lang": "qst",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110767243814687078",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "？ https://t.co/BzTP8DGwBX"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3072,
+        "media_key": "3_2110767219693244422",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUrzml1a0AYovzO.jpg",
+        "width": 3072
+      },
+      {
+        "height": 3076,
+        "media_key": "3_2110767232557174786",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUrznVwa0AI8UPi.jpg",
+        "width": 3076
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1641968587102621696",
+        "conversation_id": "2110947207071584372",
+        "created_at": "2026-10-16T04:13:28.000Z",
+        "display_text_range": [
+          0,
+          1
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T05:13:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110947207071584372"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/orange6699166/…",
+              "end": 25,
+              "expanded_url": "https://twitter.com/orange6699166/status/2110767243814687078",
+              "start": 2,
+              "url": "https://t.co/BzTP8DGwBX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110947207071584372",
+        "lang": "qst",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110767243814687078",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "？ https://t.co/BzTP8DGwBX"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110767219693244422",
+            "3_2110767232557174786"
+          ]
+        },
+        "author_id": "1983919037810962432",
+        "conversation_id": "2110767243814687078",
+        "created_at": "2026-10-15T16:18:21.000Z",
+        "display_text_range": [
+          0,
+          142
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T17:18:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110767243814687078"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/UnjNWsvYdJ",
+              "end": 166,
+              "expanded_url": "https://x.com/orange6699166/status/2110767243814687078/photo/1",
+              "media_key": "3_2110767219693244422",
+              "start": 143,
+              "url": "https://t.co/UnjNWsvYdJ"
+            },
+            {
+              "display_url": "pic.x.com/UnjNWsvYdJ",
+              "end": 166,
+              "expanded_url": "https://x.com/orange6699166/status/2110767243814687078/photo/1",
+              "media_key": "3_2110767232557174786",
+              "start": 143,
+              "url": "https://t.co/UnjNWsvYdJ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110767243814687078",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2110767219693244422"
+          },
+          {
+            "media_key": "3_2110767232557174786"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3498,
+          "impression_count": 487919,
+          "like_count": 7999,
+          "quote_count": 395,
+          "reply_count": 108,
+          "retweet_count": 364
+        },
+        "reply_settings": "everyone",
+        "text": "A0阶级性生活指南/野外制取假阳具！\n首先捡一些瓶子，在火上旋转加热，瓶会逐渐收缩（过程需反复尝试积累经验，记得多捡几个瓶子，会有损耗）\n加热时记得不时凝开瓶盖泄压，提防爆炸。 多试几次就可以成功，瓶子由大变小，并具有光滑的表面，直接用或带套用都可以\n原创内容,旨在娱乐，禁止恶意转发 https://t.co/UnjNWsvYdJ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-04-01T01:00:11.000Z",
+        "description": "只回fo感兴趣的\nNGL https://t.co/Dhfap4dheT\n防炸@0voki33Me2",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 39,
+                "username": "0voki33Me2"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/0voki33me",
+                "end": 36,
+                "expanded_url": "https://ngl.link/0voki33me",
+                "start": 13,
+                "url": "https://t.co/Dhfap4dheT"
+              }
+            ]
+          }
+        },
+        "id": "1641968587102621696",
+        "is_identity_verified": false,
+        "location": "可以叫我静",
+        "most_recent_tweet_id": "2110947207071584372",
+        "name": "4w4y",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1641968587102621696/1771696358",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2025267837263380484/sO1VN491_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 894,
+          "following_count": 1137,
+          "like_count": 7660,
+          "listed_count": 0,
+          "media_count": 401,
+          "tweet_count": 7742
+        },
+        "url": "",
+        "username": "0voki33Me",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-10-30T15:29:11.000Z",
+        "description": "前甜野猫，二代目）\n推主是⭕sub,喜欢Spanking，许愿一个dom！180/60kg,性别是mtf/无明确取向，可能是泛？尊重包容，欢迎与我聊天💬！\n喜欢一切有趣的东西🥳\n下方是我的telegram，防失联",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/Lophophora3",
+                "end": 23,
+                "expanded_url": "http://t.me/Lophophora3",
+                "start": 0,
+                "url": "https://t.co/6INVOReCKI"
+              }
+            ]
+          }
+        },
+        "id": "1983919037810962432",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110939836219580907",
+        "name": "orange🏳️‍🌈",
+        "pinned_tweet_id": "2105432998057550120",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1983919037810962432/1761925519",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1983919237950533632/nGPoOIGy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 264,
+          "following_count": 477,
+          "like_count": 4227,
+          "listed_count": 3,
+          "media_count": 204,
+          "tweet_count": 1793
+        },
+        "url": "https://t.co/6INVOReCKI",
+        "username": "orange6699166",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,363 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1641968587102621696",
+    "conversation_id": "2105561884665753693",
+    "created_at": "2026-10-19T13:28:09.000Z",
+    "display_text_range": [
+      47,
+      51
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T14:28:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112173960767098997"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2074936970610987008",
+          "start": 0,
+          "username": "NicoleTravabgk"
+        },
+        {
+          "end": 31,
+          "id": "2089362780633931776",
+          "start": 16,
+          "username": "chooselifehnvj"
+        },
+        {
+          "end": 46,
+          "id": "1987805389904396288",
+          "start": 32,
+          "username": "HaruYukii0421"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112173960767098997",
+    "in_reply_to_user_id": "2074936970610987008",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2105561884665753693",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@NicoleTravabgk @chooselifehnvj @HaruYukii0421 普瑞巴林"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2285,
+        "media_key": "3_2105561858937917440",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTh1Wt6bEAAwU89.jpg",
+        "width": 4096
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1641968587102621696",
+        "conversation_id": "2105561884665753693",
+        "created_at": "2026-10-19T13:28:09.000Z",
+        "display_text_range": [
+          47,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T14:28:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112173960767098997"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2074936970610987008",
+              "start": 0,
+              "username": "NicoleTravabgk"
+            },
+            {
+              "end": 31,
+              "id": "2089362780633931776",
+              "start": 16,
+              "username": "chooselifehnvj"
+            },
+            {
+              "end": 46,
+              "id": "1987805389904396288",
+              "start": 32,
+              "username": "HaruYukii0421"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112173960767098997",
+        "in_reply_to_user_id": "2074936970610987008",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105561884665753693",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@NicoleTravabgk @chooselifehnvj @HaruYukii0421 普瑞巴林"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2105561858937917440"
+          ]
+        },
+        "author_id": "2074936970610987008",
+        "conversation_id": "2105561884665753693",
+        "created_at": "2026-10-01T07:34:07.000Z",
+        "display_text_range": [
+          0,
+          62
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-01T08:34:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2105561884665753693"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 21,
+              "id": "1987805389904396288",
+              "start": 7,
+              "username": "HaruYukii0421"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/piQVtEfEQv",
+              "end": 86,
+              "expanded_url": "https://x.com/NicoleTravabgk/status/2105561884665753693/photo/1",
+              "media_key": "3_2105561858937917440",
+              "start": 63,
+              "url": "https://t.co/piQVtEfEQv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105561884665753693",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2105561858937917440"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1685,
+          "like_count": 33,
+          "quote_count": 0,
+          "reply_count": 32,
+          "retweet_count": 31
+        },
+        "reply_settings": "everyone",
+        "text": "恭喜上期中奖者@HaruYukii0421 ，本推底下继续抽，关注转发评论你经常吃的一种药，有机会获得「黄灼哦」🥳两天后开奖 https://t.co/piQVtEfEQv"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-04-01T01:00:11.000Z",
+        "description": "只回fo感兴趣的\nNGL https://t.co/Dhfap4dheT\n防炸@0voki33Me2",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 39,
+                "username": "0voki33Me2"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/0voki33me",
+                "end": 36,
+                "expanded_url": "https://ngl.link/0voki33me",
+                "start": 13,
+                "url": "https://t.co/Dhfap4dheT"
+              }
+            ]
+          }
+        },
+        "id": "1641968587102621696",
+        "is_identity_verified": false,
+        "location": "可以叫我静",
+        "most_recent_tweet_id": "2112173960767098997",
+        "name": "4w4y",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1641968587102621696/1771696358",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2025267837263380484/sO1VN491_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 902,
+          "following_count": 837,
+          "like_count": 7750,
+          "listed_count": 0,
+          "media_count": 405,
+          "tweet_count": 7802
+        },
+        "url": "",
+        "username": "0voki33Me",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-08T19:23:10.000Z",
+        "description": "杀不死我的，只会让我更加强大\n平等交流社区/实验科研/药物科普/rc出售\n逃生仓：@QuantumStrr9uy\ntg群：https://t.co/6dIV2Getm3\n频道：https://t.co/iotvF7pLoK",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 56,
+                "start": 41,
+                "username": "QuantumStrr9uy"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "t.me/+gjb2OqUsan1jO…",
+                "end": 84,
+                "expanded_url": "https://t.me/+gjb2OqUsan1jOGNl",
+                "start": 61,
+                "url": "https://t.co/6dIV2Getm3"
+              },
+              {
+                "display_url": "t.me/pingjingluo",
+                "end": 111,
+                "expanded_url": "https://t.me/pingjingluo",
+                "start": 88,
+                "url": "https://t.co/iotvF7pLoK"
+              }
+            ]
+          }
+        },
+        "id": "2074936970610987008",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112153400687448371",
+        "name": "平静屋（rc有售）",
+        "pinned_tweet_id": "2108233058336039176",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101285311938797568/8lGOnqme_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 394,
+          "following_count": 45,
+          "like_count": 167,
+          "listed_count": 0,
+          "media_count": 11,
+          "tweet_count": 72
+        },
+        "url": "",
+        "username": "NicoleTravabgk",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-17T14:49:05.000Z",
+        "description": "想拥有坚硬躯壳 💊都回 友所有人",
+        "id": "2089362780633931776",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112170395650638120",
+        "name": "桥克力",
+        "pinned_tweet_id": "2111830740162023873",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105188862494711808/kTOei-_C_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 244,
+          "following_count": 385,
+          "like_count": 975,
+          "listed_count": 0,
+          "media_count": 73,
+          "tweet_count": 933
+        },
+        "url": "",
+        "username": "chooselifehnvj",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-11-10T08:52:10.000Z",
+        "description": "=迟羊\n🔪💊❤️\n查成分回fo",
+        "id": "1987805389904396288",
+        "is_identity_verified": false,
+        "location": "请输入文本",
+        "most_recent_tweet_id": "2111034482849714539",
+        "name": "迟羊",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1987805389904396288/1785696784",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2073347565870059520/NVJw553W_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 925,
+          "following_count": 661,
+          "like_count": 16139,
+          "listed_count": 0,
+          "media_count": 40,
+          "tweet_count": 1216
+        },
+        "url": "",
+        "username": "HaruYukii0421",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

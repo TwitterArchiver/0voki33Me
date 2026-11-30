@@ -1,0 +1,275 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1641968587102621696",
+    "conversation_id": "2126573781460439374",
+    "created_at": "2026-11-28T13:19:52.000Z",
+    "display_text_range": [
+      25,
+      29
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T14:19:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126667391304368372"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "2126569832305053697",
+          "start": 0,
+          "username": "i99n1b1"
+        },
+        {
+          "end": 24,
+          "id": "1971234326785425417",
+          "start": 9,
+          "username": "manbuzaisenlin"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126667391304368372",
+    "in_reply_to_user_id": "2126569832305053697",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126573781460439374",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@i99n1b1 @manbuzaisenlin 想吃想吃"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1641968587102621696",
+        "conversation_id": "2126573781460439374",
+        "created_at": "2026-11-28T13:19:52.000Z",
+        "display_text_range": [
+          25,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T14:19:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126667391304368372"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2126569832305053697",
+              "start": 0,
+              "username": "i99n1b1"
+            },
+            {
+              "end": 24,
+              "id": "1971234326785425417",
+              "start": 9,
+              "username": "manbuzaisenlin"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126667391304368372",
+        "in_reply_to_user_id": "2126569832305053697",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126573781460439374",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@i99n1b1 @manbuzaisenlin 想吃想吃"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2126569832305053697",
+        "conversation_id": "2126573781460439374",
+        "created_at": "2026-11-28T07:07:53.000Z",
+        "display_text_range": [
+          0,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T08:07:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126573781460439374"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2126573781460439374",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 299,
+          "like_count": 19,
+          "quote_count": 0,
+          "reply_count": 15,
+          "retweet_count": 16
+        },
+        "reply_settings": "everyone",
+        "text": "转发抽奖送合成卡西酮和MDMA衍生物哦，转帖点赞送，送三份，随机抽哦"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-04-01T01:00:11.000Z",
+        "description": "只回fo感兴趣的\nNGL https://t.co/Dhfap4dheT\n防炸@0voki33Me2",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 39,
+                "username": "0voki33Me2"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/0voki33me",
+                "end": 36,
+                "expanded_url": "https://ngl.link/0voki33me",
+                "start": 13,
+                "url": "https://t.co/Dhfap4dheT"
+              }
+            ]
+          }
+        },
+        "id": "1641968587102621696",
+        "is_identity_verified": false,
+        "location": "可以叫我静",
+        "most_recent_tweet_id": "2126667391304368372",
+        "name": "4w4y",
+        "pinned_tweet_id": "2112172734927212678",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1641968587102621696/1771696358",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2025267837263380484/sO1VN491_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 962,
+          "following_count": 748,
+          "like_count": 8360,
+          "listed_count": 0,
+          "media_count": 437,
+          "tweet_count": 8480
+        },
+        "url": "",
+        "username": "0voki33Me",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-28T06:54:45.000Z",
+        "description": "出售合成卡西酮iso dpt pcpyN-propyl（有一些神秘物质，抽奖送） Nrg1，mbzp，MDMA衍生物，接受所有毒品药品质询\n\ntg：https://t.co/3JqxvljoPL",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/yao92929",
+                "end": 97,
+                "expanded_url": "https://t.me/yao92929",
+                "start": 74,
+                "url": "https://t.co/3JqxvljoPL"
+              }
+            ]
+          }
+        },
+        "id": "2126569832305053697",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126619721672098270",
+        "name": "萩月月月月月🍥",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126571727333584896/8Ho6dU3Y_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 17,
+          "following_count": 16,
+          "like_count": 0,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 3
+        },
+        "url": "",
+        "username": "i99n1b1",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-09-25T15:24:35.000Z",
+        "description": "湘西赴尸术第十五代传人，唢呐二级，专业追魂曲演奏师，纸钱批发一手货源，专业哭丧团队，坟头草专人代清理，寿衣定制，骨灰盒专卖，白事殡葬一条龙服务",
+        "id": "1971234326785425417",
+        "is_identity_verified": false,
+        "location": "🪦",
+        "most_recent_tweet_id": "2126660249323192808",
+        "name": "乱2.0",
+        "pinned_tweet_id": "2124916946630283572",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1971234326785425417/1759535646",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118126345712701440/4RonEp2n_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 256,
+          "following_count": 99,
+          "like_count": 1833,
+          "listed_count": 1,
+          "media_count": 58,
+          "tweet_count": 670
+        },
+        "url": "",
+        "username": "manbuzaisenlin",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

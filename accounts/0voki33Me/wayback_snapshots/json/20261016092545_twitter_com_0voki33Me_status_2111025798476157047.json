@@ -1,0 +1,350 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1641968587102621696",
+    "conversation_id": "2110978401997881501",
+    "created_at": "2026-10-16T09:25:45.000Z",
+    "display_text_range": [
+      43,
+      46
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T10:25:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111025798476157047"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1684493949044396032",
+          "start": 0,
+          "username": "Purity1415742"
+        },
+        {
+          "end": 26,
+          "id": "2063632258897252352",
+          "start": 15,
+          "username": "Lanan_2984"
+        },
+        {
+          "end": 42,
+          "id": "1629877998148042757",
+          "start": 27,
+          "username": "99905230523aol"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111025798476157047",
+    "in_reply_to_user_id": "1684493949044396032",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110978401997881501",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Purity1415742 @Lanan_2984 @99905230523aol 吓哭了"
+  },
+  "errors": [
+    {
+      "detail": "User has been suspended: [99905230523aol].",
+      "parameter": "entities.mentions.username",
+      "resource_id": "99905230523aol",
+      "resource_type": "user",
+      "title": "Forbidden",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "99905230523aol"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "height": 1482,
+        "media_key": "3_2110978394024443904",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUuzqjhaAAAXaqX.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1641968587102621696",
+        "conversation_id": "2110978401997881501",
+        "created_at": "2026-10-16T09:25:45.000Z",
+        "display_text_range": [
+          43,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T10:25:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111025798476157047"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1684493949044396032",
+              "start": 0,
+              "username": "Purity1415742"
+            },
+            {
+              "end": 26,
+              "id": "2063632258897252352",
+              "start": 15,
+              "username": "Lanan_2984"
+            },
+            {
+              "end": 42,
+              "id": "1629877998148042757",
+              "start": 27,
+              "username": "99905230523aol"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111025798476157047",
+        "in_reply_to_user_id": "1684493949044396032",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110978401997881501",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Purity1415742 @Lanan_2984 @99905230523aol 吓哭了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110978394024443904"
+          ]
+        },
+        "author_id": "1684493949044396032",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2110978401997881501",
+        "created_at": "2026-10-16T06:17:25.000Z",
+        "display_text_range": [
+          0,
+          71
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T07:17:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110978401997881501"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 35,
+              "id": "1629877998148042757",
+              "start": 20,
+              "username": "99905230523aol"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/3qVsvtP6ud",
+              "end": 95,
+              "expanded_url": "https://x.com/Purity1415742/status/2110978401997881501/photo/1",
+              "media_key": "3_2110978394024443904",
+              "start": 72,
+              "url": "https://t.co/3qVsvtP6ud"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110978401997881501",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2110978394024443904"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 143,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 8,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "这里是账号共同运营人松散，无政府主义联盟@99905230523aol也就是安那其目前已被晶哥逮捕。账号目前已被冻结，未收货的请联系我给你发货 https://t.co/3qVsvtP6ud"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-04-01T01:00:11.000Z",
+        "description": "只回fo感兴趣的\nNGL https://t.co/Dhfap4dheT\n防炸@0voki33Me2",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 39,
+                "username": "0voki33Me2"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/0voki33me",
+                "end": 36,
+                "expanded_url": "https://ngl.link/0voki33me",
+                "start": 13,
+                "url": "https://t.co/Dhfap4dheT"
+              }
+            ]
+          }
+        },
+        "id": "1641968587102621696",
+        "is_identity_verified": false,
+        "location": "可以叫我静",
+        "most_recent_tweet_id": "2111025798476157047",
+        "name": "4w4y",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1641968587102621696/1771696358",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2025267837263380484/sO1VN491_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 896,
+          "following_count": 1138,
+          "like_count": 7672,
+          "listed_count": 0,
+          "media_count": 402,
+          "tweet_count": 7753
+        },
+        "url": "",
+        "username": "0voki33Me",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-07-27T09:20:42.000Z",
+        "description": "",
+        "id": "1684493949044396032",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111011359496548477",
+        "name": "松散春夏季",
+        "pinned_tweet_id": "2110708952988299293",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108794420141391872/0IbfEjVT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 48,
+          "following_count": 88,
+          "like_count": 54,
+          "listed_count": 0,
+          "media_count": 3,
+          "tweet_count": 67
+        },
+        "url": "",
+        "username": "Purity1415742",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-07T14:44:01.000Z",
+        "description": "双相/INFP/负面/性格不好/戒o戒割/友同友全部/泛性恋/🚪30/同类互fo直接私信/喜欢所有善良的人^_^\n匿名箱↓",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lanan64541",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lanan64541",
+                "start": 0,
+                "url": "https://t.co/2wJQT6RK5G"
+              }
+            ]
+          }
+        },
+        "id": "2063632258897252352",
+        "is_identity_verified": false,
+        "location": "墓地",
+        "most_recent_tweet_id": "2111024257316917491",
+        "name": "蓝桉",
+        "pinned_tweet_id": "2106760948342251983",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2063632258897252352/1791490530",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106766469271007232/prV2ZKK7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 471,
+          "following_count": 337,
+          "like_count": 1401,
+          "listed_count": 0,
+          "media_count": 34,
+          "tweet_count": 608
+        },
+        "url": "https://t.co/2wJQT6RK5G",
+        "username": "Lanan_2984",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

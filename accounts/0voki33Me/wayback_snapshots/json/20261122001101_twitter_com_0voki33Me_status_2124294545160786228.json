@@ -1,0 +1,239 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1641968587102621696",
+    "conversation_id": "2124145232484917724",
+    "created_at": "2026-11-22T00:11:01.000Z",
+    "display_text_range": [
+      17,
+      29
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T01:11:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124294545160786228"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1821050060903505920",
+          "start": 0,
+          "username": "ChenYijun040408"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124294545160786228",
+    "in_reply_to_user_id": "1821050060903505920",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124145232484917724",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ChenYijun040408 买列管的会，买rc不知道"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1641968587102621696",
+        "conversation_id": "2124145232484917724",
+        "created_at": "2026-11-22T00:11:01.000Z",
+        "display_text_range": [
+          17,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T01:11:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124294545160786228"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1821050060903505920",
+              "start": 0,
+              "username": "ChenYijun040408"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124294545160786228",
+        "in_reply_to_user_id": "1821050060903505920",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124145232484917724",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ChenYijun040408 买列管的会，买rc不知道"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1821050060903505920",
+        "conversation_id": "2124145232484917724",
+        "created_at": "2026-11-21T14:17:42.000Z",
+        "display_text_range": [
+          0,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T15:17:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124145232484917724"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2124145232484917724",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 965,
+          "like_count": 11,
+          "quote_count": 0,
+          "reply_count": 9,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "在不卖药的情况下，oder怎样会被晶呢\n买药有可能被晶吗"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-04-01T01:00:11.000Z",
+        "description": "只回fo感兴趣的\nNGL https://t.co/Dhfap4dheT\n防炸@0voki33Me2",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 39,
+                "username": "0voki33Me2"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/0voki33me",
+                "end": 36,
+                "expanded_url": "https://ngl.link/0voki33me",
+                "start": 13,
+                "url": "https://t.co/Dhfap4dheT"
+              }
+            ]
+          }
+        },
+        "id": "1641968587102621696",
+        "is_identity_verified": false,
+        "location": "可以叫我静",
+        "most_recent_tweet_id": "2124294545160786228",
+        "name": "4w4y",
+        "pinned_tweet_id": "2112172734927212678",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1641968587102621696/1771696358",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2025267837263380484/sO1VN491_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 936,
+          "following_count": 741,
+          "like_count": 8269,
+          "listed_count": 0,
+          "media_count": 431,
+          "tweet_count": 8335
+        },
+        "url": "",
+        "username": "0voki33Me",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-07T05:05:53.000Z",
+        "description": "可以叫我陈一珺\n丨oder丨自残丨友跨丨09丨高三生丨ip首都丨同类d我互fo呀丨直fo就是喜欢你呀丨目前尚未确诊任何心理疾病因为不被允许丨白天不常在线丨人生的意义就是酒精、尼古丁和阿片丨\n不太会聊天，但是我很喜欢你找我说话呀我会很开心的\n匿名私信快来玩⬇️",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/cyjjj1",
+                "end": 23,
+                "expanded_url": "https://ngl.link/cyjjj1",
+                "start": 0,
+                "url": "https://t.co/Kp5lBSi4Ng"
+              }
+            ]
+          }
+        },
+        "id": "1821050060903505920",
+        "is_identity_verified": false,
+        "location": "波多黎各",
+        "most_recent_tweet_id": "2124178982459318471",
+        "name": "cyjjj",
+        "pinned_tweet_id": "2123995785528299549",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1821050060903505920/1794829774",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122296185654251520/WKt_DeiG_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 162,
+          "following_count": 132,
+          "like_count": 3648,
+          "listed_count": 0,
+          "media_count": 47,
+          "tweet_count": 450
+        },
+        "url": "https://t.co/Kp5lBSi4Ng",
+        "username": "ChenYijun040408",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

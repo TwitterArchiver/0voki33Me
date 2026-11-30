@@ -1,0 +1,247 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1641968587102621696",
+    "conversation_id": "2111632372877889897",
+    "created_at": "2026-10-18T01:36:04.000Z",
+    "display_text_range": [
+      0,
+      51
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T02:36:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111632372877889897"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1379201115649142787",
+          "start": 3,
+          "username": "pr80nat"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111632372877889897",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111627939494478117",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @pr80nat: 寻回互关贴！！！！\n求眼熟的各位帮转一下🙏🙏🙏\n(╥﹏╥)\n我是原药百 沐雨"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1641968587102621696",
+        "conversation_id": "2111632372877889897",
+        "created_at": "2026-10-18T01:36:04.000Z",
+        "display_text_range": [
+          0,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T02:36:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111632372877889897"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1379201115649142787",
+              "start": 3,
+              "username": "pr80nat"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111632372877889897",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111627939494478117",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @pr80nat: 寻回互关贴！！！！\n求眼熟的各位帮转一下🙏🙏🙏\n(╥﹏╥)\n我是原药百 沐雨"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1379201115649142787",
+        "conversation_id": "2111627939494478117",
+        "created_at": "2026-10-18T01:18:27.000Z",
+        "display_text_range": [
+          0,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T02:18:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111627939494478117"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2111627939494478117",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 24,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "寻回互关贴！！！！\n求眼熟的各位帮转一下🙏🙏🙏\n(╥﹏╥)\n我是原药百 沐雨"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-04-01T01:00:11.000Z",
+        "description": "只回fo感兴趣的\nNGL https://t.co/Dhfap4dheT\n防炸@0voki33Me2",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 39,
+                "username": "0voki33Me2"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/0voki33me",
+                "end": 36,
+                "expanded_url": "https://ngl.link/0voki33me",
+                "start": 13,
+                "url": "https://t.co/Dhfap4dheT"
+              }
+            ]
+          }
+        },
+        "id": "1641968587102621696",
+        "is_identity_verified": false,
+        "location": "可以叫我静",
+        "most_recent_tweet_id": "2111632372877889897",
+        "name": "4w4y",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1641968587102621696/1771696358",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2025267837263380484/sO1VN491_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 899,
+          "following_count": 1140,
+          "like_count": 7702,
+          "listed_count": 0,
+          "media_count": 404,
+          "tweet_count": 7774
+        },
+        "url": "",
+        "username": "0voki33Me",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-04-05T22:36:09.000Z",
+        "description": "永夜安港………你在永夜里永远安全的港湾\n继承璐的遗志 永夜及名人堂官方背书\n购买RC 或原粉联系tg：https://t.co/EEX7LugwWO",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/drug_artist",
+                "end": 74,
+                "expanded_url": "http://t.me/drug_artist",
+                "start": 51,
+                "url": "https://t.co/EEX7LugwWO"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "pr80.net",
+                "end": 23,
+                "expanded_url": "http://pr80.net",
+                "start": 0,
+                "url": "https://t.co/cZkez63iNv"
+              }
+            ]
+          }
+        },
+        "id": "1379201115649142787",
+        "is_identity_verified": false,
+        "location": "Xanax 天国",
+        "most_recent_tweet_id": "2111627939494478117",
+        "name": "永夜安港pr80.net",
+        "pinned_tweet_id": "2111592185426817137",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1379201115649142787/1792255933",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111489417638776832/hAiB4OVQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 47,
+          "following_count": 23,
+          "like_count": 63,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 9
+        },
+        "url": "https://t.co/cZkez63iNv",
+        "username": "pr80nat",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

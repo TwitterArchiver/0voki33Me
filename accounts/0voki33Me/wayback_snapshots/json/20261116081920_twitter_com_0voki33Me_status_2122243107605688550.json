@@ -1,0 +1,295 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1641968587102621696",
+    "conversation_id": "2122217764995883381",
+    "created_at": "2026-11-16T08:19:20.000Z",
+    "display_text_range": [
+      13,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T09:19:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122243107605688550"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1979108124985561088",
+          "start": 0,
+          "username": "eguchi_egeg"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122243107605688550",
+    "in_reply_to_user_id": "1979108124985561088",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122217764995883381",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@eguchi_egeg 萌哭了呀！！"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2122217746109022208",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXOhy8zbwAAQx48.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2122217746104807424",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXOhy8ybcAAr8SE.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2122217746129891328",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXOhy84aMAAnS7K.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1641968587102621696",
+        "conversation_id": "2122217764995883381",
+        "created_at": "2026-11-16T08:19:20.000Z",
+        "display_text_range": [
+          13,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T09:19:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122243107605688550"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1979108124985561088",
+              "start": 0,
+              "username": "eguchi_egeg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122243107605688550",
+        "in_reply_to_user_id": "1979108124985561088",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122217764995883381",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@eguchi_egeg 萌哭了呀！！"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122217746109022208",
+            "3_2122217746104807424",
+            "3_2122217746129891328"
+          ]
+        },
+        "author_id": "1979108124985561088",
+        "conversation_id": "2122217764995883381",
+        "created_at": "2026-11-16T06:38:38.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T07:38:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122217764995883381"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/FL7hhRVNXq",
+              "end": 29,
+              "expanded_url": "https://x.com/eguchi_egeg/status/2122217764995883381/photo/1",
+              "media_key": "3_2122217746109022208",
+              "start": 6,
+              "url": "https://t.co/FL7hhRVNXq"
+            },
+            {
+              "display_url": "pic.x.com/FL7hhRVNXq",
+              "end": 29,
+              "expanded_url": "https://x.com/eguchi_egeg/status/2122217764995883381/photo/2",
+              "media_key": "3_2122217746104807424",
+              "start": 6,
+              "url": "https://t.co/FL7hhRVNXq"
+            },
+            {
+              "display_url": "pic.x.com/FL7hhRVNXq",
+              "end": 29,
+              "expanded_url": "https://x.com/eguchi_egeg/status/2122217764995883381/photo/3",
+              "media_key": "3_2122217746129891328",
+              "start": 6,
+              "url": "https://t.co/FL7hhRVNXq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122217764995883381",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2122217746109022208"
+          },
+          {
+            "media_key": "3_2122217746104807424"
+          },
+          {
+            "media_key": "3_2122217746129891328"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 318,
+          "like_count": 24,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我就發這個 https://t.co/FL7hhRVNXq"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-04-01T01:00:11.000Z",
+        "description": "只回fo感兴趣的\nNGL https://t.co/Dhfap4dheT\n防炸@0voki33Me2",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 39,
+                "username": "0voki33Me2"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/0voki33me",
+                "end": 36,
+                "expanded_url": "https://ngl.link/0voki33me",
+                "start": 13,
+                "url": "https://t.co/Dhfap4dheT"
+              }
+            ]
+          }
+        },
+        "id": "1641968587102621696",
+        "is_identity_verified": false,
+        "location": "可以叫我静",
+        "most_recent_tweet_id": "2122243107605688550",
+        "name": "4w4y",
+        "pinned_tweet_id": "2112172734927212678",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1641968587102621696/1771696358",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2025267837263380484/sO1VN491_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 934,
+          "following_count": 737,
+          "like_count": 8199,
+          "listed_count": 0,
+          "media_count": 425,
+          "tweet_count": 8235
+        },
+        "url": "",
+        "username": "0voki33Me",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-10-17T08:52:09.000Z",
+        "description": "=呕呕｜🇨🇳🇭🇰｜中二病｜我不是南涼｜攻擊性強 路評的時候嘴巴放乾淨點",
+        "id": "1979108124985561088",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122236096365089247",
+        "name": "えぐち",
+        "pinned_tweet_id": "2115215140333470027",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1979108124985561088/1760691760",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107706362289672192/Moq0DAZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1268,
+          "following_count": 751,
+          "like_count": 6569,
+          "listed_count": 5,
+          "media_count": 233,
+          "tweet_count": 1920
+        },
+        "url": "",
+        "username": "eguchi_egeg",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

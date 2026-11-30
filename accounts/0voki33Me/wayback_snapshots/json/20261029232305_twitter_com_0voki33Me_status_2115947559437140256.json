@@ -1,0 +1,252 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1641968587102621696",
+    "conversation_id": "2115750591133876494",
+    "created_at": "2026-10-29T23:23:05.000Z",
+    "display_text_range": [
+      12,
+      47
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-30T00:23:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115947559437140256"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1582160749648285697",
+          "start": 0,
+          "username": "Dangdangpi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115947559437140256",
+    "in_reply_to_user_id": "1582160749648285697",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115750591133876494",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Dangdangpi 卧槽都问了什么啊，我感觉我印象里也买了这么一个药商的药，怎么处置的🥲🥲"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1641968587102621696",
+        "conversation_id": "2115750591133876494",
+        "created_at": "2026-10-29T23:23:05.000Z",
+        "display_text_range": [
+          12,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T00:23:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115947559437140256"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1582160749648285697",
+              "start": 0,
+              "username": "Dangdangpi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115947559437140256",
+        "in_reply_to_user_id": "1582160749648285697",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115750591133876494",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Dangdangpi 卧槽都问了什么啊，我感觉我印象里也买了这么一个药商的药，怎么处置的🥲🥲"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1582160749648285697",
+        "conversation_id": "2115750591133876494",
+        "created_at": "2026-10-29T10:20:24.000Z",
+        "display_text_range": [
+          0,
+          63
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T11:20:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115750591133876494"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2115750591133876494",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 1405,
+          "like_count": 15,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "我靠我八月初找一个叫金时的药商买右美和pr，刚刚家长和我说派出所打电话说让过去配合调查，问了买的药物种类，应该没什么事情吧w…"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-04-01T01:00:11.000Z",
+        "description": "只回fo感兴趣的\nNGL https://t.co/Dhfap4dheT\n防炸@0voki33Me2",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 39,
+                "username": "0voki33Me2"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/0voki33me",
+                "end": 36,
+                "expanded_url": "https://ngl.link/0voki33me",
+                "start": 13,
+                "url": "https://t.co/Dhfap4dheT"
+              }
+            ]
+          }
+        },
+        "id": "1641968587102621696",
+        "is_identity_verified": false,
+        "location": "可以叫我静",
+        "most_recent_tweet_id": "2115947559437140256",
+        "name": "4w4y",
+        "pinned_tweet_id": "2112172734927212678",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1641968587102621696/1771696358",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2025267837263380484/sO1VN491_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 928,
+          "following_count": 730,
+          "like_count": 7965,
+          "listed_count": 0,
+          "media_count": 416,
+          "tweet_count": 7966
+        },
+        "url": "",
+        "username": "0voki33Me",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-10-18T00:05:01.000Z",
+        "description": "08|晓山瑞希| mtx🍥🏳️‍⚧️|互fo|OI中退|扩列dd|小证含糖\n最爱的春江宝宝(爱人)@cj251051\n最爱最喜欢的姐姐@byeddsrem\n想要爱，铛铛的未来要和春江一起",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 58,
+                "start": 49,
+                "username": "cj251051"
+              },
+              {
+                "end": 77,
+                "start": 67,
+                "username": "byeddsrem"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/dangdangpi",
+                "end": 23,
+                "expanded_url": "https://t.me/dangdangpi",
+                "start": 0,
+                "url": "https://t.co/Qt2xnf19bI"
+              }
+            ]
+          }
+        },
+        "id": "1582160749648285697",
+        "is_identity_verified": false,
+        "location": "誰もいないの世界",
+        "most_recent_tweet_id": "2115946208242155707",
+        "name": "铛铛🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1582160749648285697/1715620509",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2076289489815945216/r8olOEvp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 253,
+          "following_count": 233,
+          "like_count": 3133,
+          "listed_count": 1,
+          "media_count": 57,
+          "tweet_count": 945
+        },
+        "url": "https://t.co/Qt2xnf19bI",
+        "username": "Dangdangpi",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,313 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1641968587102621696",
+    "conversation_id": "2110403512681345447",
+    "created_at": "2026-10-15T01:38:58.000Z",
+    "display_text_range": [
+      12,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-15T02:38:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110545939111018672"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1429055428374130693",
+          "start": 0,
+          "username": "Gamer94469"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110545939111018672",
+    "in_reply_to_user_id": "1429055428374130693",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110403512681345447",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Gamer94469 帅哭了"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1821,
+        "media_key": "3_2110403490749284352",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUmoyx7bAAAWi-_.jpg",
+        "width": 2048
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2110403490753466368",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUmoyx8a0AAl-Wf.jpg",
+        "width": 1152
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2110403490753515520",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUmoyx8bkAAqLJY.jpg",
+        "width": 1152
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2110403490724081665",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUmoyx1acAE_lag.jpg",
+        "width": 1152
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1641968587102621696",
+        "conversation_id": "2110403512681345447",
+        "created_at": "2026-10-15T01:38:58.000Z",
+        "display_text_range": [
+          12,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T02:38:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110545939111018672"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1429055428374130693",
+              "start": 0,
+              "username": "Gamer94469"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110545939111018672",
+        "in_reply_to_user_id": "1429055428374130693",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110403512681345447",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Gamer94469 帅哭了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110403490749284352",
+            "3_2110403490753466368",
+            "3_2110403490753515520",
+            "3_2110403490724081665"
+          ]
+        },
+        "author_id": "1429055428374130693",
+        "conversation_id": "2110403512681345447",
+        "created_at": "2026-10-14T16:13:01.000Z",
+        "display_text_range": [
+          0,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T17:13:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110403512681345447"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/w1Md3mS82h",
+              "end": 45,
+              "expanded_url": "https://x.com/Gamer94469/status/2110403512681345447/photo/1",
+              "media_key": "3_2110403490749284352",
+              "start": 22,
+              "url": "https://t.co/w1Md3mS82h"
+            },
+            {
+              "display_url": "pic.x.com/w1Md3mS82h",
+              "end": 45,
+              "expanded_url": "https://x.com/Gamer94469/status/2110403512681345447/photo/1",
+              "media_key": "3_2110403490753466368",
+              "start": 22,
+              "url": "https://t.co/w1Md3mS82h"
+            },
+            {
+              "display_url": "pic.x.com/w1Md3mS82h",
+              "end": 45,
+              "expanded_url": "https://x.com/Gamer94469/status/2110403512681345447/photo/1",
+              "media_key": "3_2110403490753515520",
+              "start": 22,
+              "url": "https://t.co/w1Md3mS82h"
+            },
+            {
+              "display_url": "pic.x.com/w1Md3mS82h",
+              "end": 45,
+              "expanded_url": "https://x.com/Gamer94469/status/2110403512681345447/photo/1",
+              "media_key": "3_2110403490724081665",
+              "start": 22,
+              "url": "https://t.co/w1Md3mS82h"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110403512681345447",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2110403490749284352"
+          },
+          {
+            "media_key": "3_2110403490753466368"
+          },
+          {
+            "media_key": "3_2110403490753515520"
+          },
+          {
+            "media_key": "3_2110403490724081665"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 611,
+          "like_count": 32,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "小时候画这些东西的时候配乐会选菊次郎的夏天 https://t.co/w1Md3mS82h"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-04-01T01:00:11.000Z",
+        "description": "只回fo感兴趣的\nNGL https://t.co/Dhfap4dheT\n防炸@0voki33Me2",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 39,
+                "username": "0voki33Me2"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/0voki33me",
+                "end": 36,
+                "expanded_url": "https://ngl.link/0voki33me",
+                "start": 13,
+                "url": "https://t.co/Dhfap4dheT"
+              }
+            ]
+          }
+        },
+        "id": "1641968587102621696",
+        "is_identity_verified": false,
+        "location": "可以叫我静",
+        "most_recent_tweet_id": "2110545939111018672",
+        "name": "4w4y",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1641968587102621696/1771696358",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2025267837263380484/sO1VN491_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 895,
+          "following_count": 1133,
+          "like_count": 7595,
+          "listed_count": 0,
+          "media_count": 394,
+          "tweet_count": 7691
+        },
+        "url": "",
+        "username": "0voki33Me",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-08-21T12:19:04.000Z",
+        "description": "即刻绞杀即刻刎颈",
+        "id": "1429055428374130693",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110409748051075574",
+        "name": "伊斯熵增",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1429055428374130693/1791952511",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110227844219666432/BXEfO7PB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1638,
+          "following_count": 351,
+          "like_count": 23452,
+          "listed_count": 1,
+          "media_count": 770,
+          "tweet_count": 6104
+        },
+        "url": "",
+        "username": "Gamer94469",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

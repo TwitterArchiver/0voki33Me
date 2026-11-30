@@ -1,0 +1,304 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1641968587102621696",
+    "conversation_id": "2110716478609903831",
+    "created_at": "2026-10-15T12:56:38.000Z",
+    "display_text_range": [
+      0,
+      5
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-15T13:56:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2110716478609903831"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/kimanbang/stat…",
+          "end": 29,
+          "expanded_url": "https://twitter.com/kimanbang/status/2110382813623320875",
+          "start": 6,
+          "url": "https://t.co/k4yQCVEFlQ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110716478609903831",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110382813623320875",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "看得我好晕 https://t.co/k4yQCVEFlQ"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 69811,
+        "height": 1280,
+        "media_key": "13_2110382570634715136",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2110382570634715136/img/23BtRQQs_W1K5JF-.jpg",
+        "public_metrics": {
+          "view_count": 722182
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2110382570634715136/vid/avc1/320x568/amsY5uoVfGxEhnmu.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2110382570634715136/vid/avc1/480x852/YRBeLqe_fAGLVIDJ.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2110382570634715136/vid/avc1/720x1280/PiJjnzM5CsHZERfi.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2110382570634715136/pl/Lg3aQxgAWlubxOro.m3u8?v=cfc"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1641968587102621696",
+        "conversation_id": "2110716478609903831",
+        "created_at": "2026-10-15T12:56:38.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T13:56:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110716478609903831"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/kimanbang/stat…",
+              "end": 29,
+              "expanded_url": "https://twitter.com/kimanbang/status/2110382813623320875",
+              "start": 6,
+              "url": "https://t.co/k4yQCVEFlQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110716478609903831",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110382813623320875",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "看得我好晕 https://t.co/k4yQCVEFlQ"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2110382570634715136"
+          ]
+        },
+        "author_id": "817848902",
+        "conversation_id": "2110382813623320875",
+        "created_at": "2026-10-14T14:50:46.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T15:50:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110382813623320875"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/twJKFs2XFl",
+              "end": 38,
+              "expanded_url": "https://x.com/kimanbang/status/2110382813623320875/video/1",
+              "media_key": "13_2110382570634715136",
+              "start": 15,
+              "url": "https://t.co/twJKFs2XFl"
+            },
+            {
+              "display_url": "x.com/utym666/status…",
+              "end": 62,
+              "expanded_url": "https://twitter.com/utym666/status/2110011718751629537",
+              "start": 39,
+              "url": "https://t.co/vzAfd7mUvp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110382813623320875",
+        "lang": "ko",
+        "media_metadata": [
+          {
+            "media_key": "13_2110382570634715136"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4572,
+          "impression_count": 1812799,
+          "like_count": 23654,
+          "quote_count": 1477,
+          "reply_count": 20,
+          "retweet_count": 5215
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110011718751629537",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "살고싶지않아서 롤러코스터탐 https://t.co/twJKFs2XFl https://t.co/vzAfd7mUvp"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-04-01T01:00:11.000Z",
+        "description": "只回fo感兴趣的\nNGL https://t.co/Dhfap4dheT\n防炸@0voki33Me2",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 39,
+                "username": "0voki33Me2"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/0voki33me",
+                "end": 36,
+                "expanded_url": "https://ngl.link/0voki33me",
+                "start": 13,
+                "url": "https://t.co/Dhfap4dheT"
+              }
+            ]
+          }
+        },
+        "id": "1641968587102621696",
+        "is_identity_verified": false,
+        "location": "可以叫我静",
+        "most_recent_tweet_id": "2110716478609903831",
+        "name": "4w4y",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1641968587102621696/1771696358",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2025267837263380484/sO1VN491_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 898,
+          "following_count": 1138,
+          "like_count": 7627,
+          "listed_count": 0,
+          "media_count": 398,
+          "tweet_count": 7715
+        },
+        "url": "",
+        "username": "0voki33Me",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2012-09-11T17:35:12.000Z",
+        "description": "https://t.co/CrqMeDj0Di",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "pushoong.com/ask/3920590797",
+                "end": 23,
+                "expanded_url": "https://pushoong.com/ask/3920590797",
+                "start": 0,
+                "url": "https://t.co/CrqMeDj0Di"
+              }
+            ]
+          }
+        },
+        "id": "817848902",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110612417394991504",
+        "name": "ma",
+        "pinned_tweet_id": "1804518716543214047",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/817848902/1758030219",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2085302206178394112/U228VeRl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 14600,
+          "following_count": 337,
+          "like_count": 15455,
+          "listed_count": 98,
+          "media_count": 62480,
+          "tweet_count": 257338
+        },
+        "url": "",
+        "username": "kimanbang",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

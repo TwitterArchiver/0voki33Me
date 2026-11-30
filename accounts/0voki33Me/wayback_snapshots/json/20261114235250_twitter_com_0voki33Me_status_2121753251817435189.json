@@ -1,0 +1,367 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1641968587102621696",
+    "conversation_id": "2121520920045236584",
+    "created_at": "2026-11-14T23:52:50.000Z",
+    "display_text_range": [
+      15,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T00:52:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121753251817435189"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2054104143212822529",
+          "start": 0,
+          "username": "dontfkblockme"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121753251817435189",
+    "in_reply_to_user_id": "2054104143212822529",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121520920045236584",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@dontfkblockme 好萌呀"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 12881,
+        "height": 1280,
+        "media_key": "13_2121520812658483200",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2121520812658483200/img/15kK8tnsjAosJO32.jpg",
+        "public_metrics": {
+          "view_count": 43
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121520812658483200/vid/avc1/320x568/Kpm_ld3ayjrS89Of.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121520812658483200/vid/avc1/480x852/nlwNs8xq2wyTLRhD.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121520812658483200/vid/avc1/720x1280/x-2p470XE119FDey.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2121520812658483200/pl/UNCpcZhbjR1J6d1k.m3u8"
+          }
+        ],
+        "width": 720
+      },
+      {
+        "duration_ms": 10731,
+        "height": 1280,
+        "media_key": "13_2121520812654297088",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2121520812654297088/img/OJiBtEDAlfu3tQUa.jpg",
+        "public_metrics": {
+          "view_count": 4
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121520812654297088/vid/avc1/320x568/mSk2Lvbyc30pL1z1.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121520812654297088/vid/avc1/480x852/5KEsKfQH4jiz68zA.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121520812654297088/vid/avc1/720x1280/maM6VVmZpvE1LmbC.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2121520812654297088/pl/0s69daJUvwQQFB65.m3u8"
+          }
+        ],
+        "width": 720
+      },
+      {
+        "duration_ms": 9065,
+        "height": 1280,
+        "media_key": "13_2121520812666781696",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2121520812666781696/img/t5JMLZqepwWse5Ky.jpg",
+        "public_metrics": {
+          "view_count": 4
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121520812666781696/vid/avc1/320x568/ff70Vu9Qb8RukGhN.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121520812666781696/vid/avc1/480x852/gu2sIm1DWX5hPnPk.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121520812666781696/vid/avc1/720x1280/0s8El7No3BOzKgh_.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2121520812666781696/pl/0wEbXtb3Rq6hHey-.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1641968587102621696",
+        "conversation_id": "2121520920045236584",
+        "created_at": "2026-11-14T23:52:50.000Z",
+        "display_text_range": [
+          15,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T00:52:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121753251817435189"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2054104143212822529",
+              "start": 0,
+              "username": "dontfkblockme"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121753251817435189",
+        "in_reply_to_user_id": "2054104143212822529",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121520920045236584",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@dontfkblockme 好萌呀"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2121520812658483200",
+            "13_2121520812654297088",
+            "13_2121520812666781696"
+          ]
+        },
+        "author_id": "2054104143212822529",
+        "conversation_id": "2121520920045236584",
+        "created_at": "2026-11-14T08:29:37.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T09:29:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121520920045236584"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ASCghSXUVG",
+              "end": 23,
+              "expanded_url": "https://x.com/dontfkblockme/status/2121520920045236584/video/1",
+              "media_key": "13_2121520812658483200",
+              "start": 0,
+              "url": "https://t.co/ASCghSXUVG"
+            },
+            {
+              "display_url": "pic.x.com/ASCghSXUVG",
+              "end": 23,
+              "expanded_url": "https://x.com/dontfkblockme/status/2121520920045236584/video/2",
+              "media_key": "13_2121520812654297088",
+              "start": 0,
+              "url": "https://t.co/ASCghSXUVG"
+            },
+            {
+              "display_url": "pic.x.com/ASCghSXUVG",
+              "end": 23,
+              "expanded_url": "https://x.com/dontfkblockme/status/2121520920045236584/video/3",
+              "media_key": "13_2121520812666781696",
+              "start": 0,
+              "url": "https://t.co/ASCghSXUVG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121520920045236584",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2121520812658483200"
+          },
+          {
+            "media_key": "13_2121520812654297088"
+          },
+          {
+            "media_key": "13_2121520812666781696"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 180,
+          "like_count": 11,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/ASCghSXUVG"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-04-01T01:00:11.000Z",
+        "description": "只回fo感兴趣的\nNGL https://t.co/Dhfap4dheT\n防炸@0voki33Me2",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 39,
+                "username": "0voki33Me2"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/0voki33me",
+                "end": 36,
+                "expanded_url": "https://ngl.link/0voki33me",
+                "start": 13,
+                "url": "https://t.co/Dhfap4dheT"
+              }
+            ]
+          }
+        },
+        "id": "1641968587102621696",
+        "is_identity_verified": false,
+        "location": "可以叫我静",
+        "most_recent_tweet_id": "2121753251817435189",
+        "name": "4w4y",
+        "pinned_tweet_id": "2112172734927212678",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1641968587102621696/1771696358",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2025267837263380484/sO1VN491_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 933,
+          "following_count": 736,
+          "like_count": 8183,
+          "listed_count": 0,
+          "media_count": 424,
+          "tweet_count": 8210
+        },
+        "url": "",
+        "username": "0voki33Me",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T07:40:52.000Z",
+        "description": "I’m a nobody",
+        "id": "2054104143212822529",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121752009477169271",
+        "name": "嘔吐物",
+        "pinned_tweet_id": "2081510795394060373",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054104143212822529/1778572130",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054106463019343872/bScXhzKi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 23,
+          "following_count": 28,
+          "like_count": 2272,
+          "listed_count": 0,
+          "media_count": 107,
+          "tweet_count": 1166
+        },
+        "url": "",
+        "username": "dontfkblockme",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

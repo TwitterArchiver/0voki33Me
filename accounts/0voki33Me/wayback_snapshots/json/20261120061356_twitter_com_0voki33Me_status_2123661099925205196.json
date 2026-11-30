@@ -1,0 +1,225 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1641968587102621696",
+    "conversation_id": "2123661099925205196",
+    "created_at": "2026-11-20T06:13:56.000Z",
+    "display_text_range": [
+      0,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-20T07:13:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2123661099925205196"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/biliboardcn/st…",
+          "end": 38,
+          "expanded_url": "https://twitter.com/biliboardcn/status/2123332527104647193",
+          "start": 15,
+          "url": "https://t.co/cHjxVerrmm"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123661099925205196",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123332527104647193",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "在学校磕普瑞巴林只是我的日常 https://t.co/cHjxVerrmm"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1641968587102621696",
+        "conversation_id": "2123661099925205196",
+        "created_at": "2026-11-20T06:13:56.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T07:13:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123661099925205196"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/biliboardcn/st…",
+              "end": 38,
+              "expanded_url": "https://twitter.com/biliboardcn/status/2123332527104647193",
+              "start": 15,
+              "url": "https://t.co/cHjxVerrmm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123661099925205196",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123332527104647193",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "在学校磕普瑞巴林只是我的日常 https://t.co/cHjxVerrmm"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1874838241855352832",
+        "conversation_id": "2123332527104647193",
+        "created_at": "2026-11-19T08:28:18.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T09:28:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123332527104647193"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2123332527104647193",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 7710,
+          "like_count": 130,
+          "quote_count": 5,
+          "reply_count": 42,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "我敢在学校od，你敢吗🥵🥵"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-04-01T01:00:11.000Z",
+        "description": "只回fo感兴趣的\nNGL https://t.co/Dhfap4dheT\n防炸@0voki33Me2",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 39,
+                "username": "0voki33Me2"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/0voki33me",
+                "end": 36,
+                "expanded_url": "https://ngl.link/0voki33me",
+                "start": 13,
+                "url": "https://t.co/Dhfap4dheT"
+              }
+            ]
+          }
+        },
+        "id": "1641968587102621696",
+        "is_identity_verified": false,
+        "location": "可以叫我静",
+        "most_recent_tweet_id": "2123661099925205196",
+        "name": "4w4y",
+        "pinned_tweet_id": "2112172734927212678",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1641968587102621696/1771696358",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2025267837263380484/sO1VN491_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 935,
+          "following_count": 737,
+          "like_count": 8236,
+          "listed_count": 0,
+          "media_count": 429,
+          "tweet_count": 8288
+        },
+        "url": "",
+        "username": "0voki33Me",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-02T15:21:07.000Z",
+        "description": "hrt/oder/knief/blood\n无证含糖/已炸柜/非心理健全人士/码农/账号运营/B站7w粉丝小up/术力口重度依赖/瓦罗兰特\n09在校高三生，欢迎互fo",
+        "id": "1874838241855352832",
+        "is_identity_verified": false,
+        "location": "中国",
+        "most_recent_tweet_id": "2123647837325971580",
+        "name": "零落",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1874838241855352832/1794048281",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117186348893519872/594g_I7__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1086,
+          "following_count": 969,
+          "like_count": 1811,
+          "listed_count": 1,
+          "media_count": 56,
+          "tweet_count": 1004
+        },
+        "url": "",
+        "username": "biliboardcn",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,275 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1641968587102621696",
+    "conversation_id": "2112838148099281048",
+    "created_at": "2026-10-21T09:27:23.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-21T10:27:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112838148099281048"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1885023730050482179",
+          "start": 3,
+          "username": "mariamamorango"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112838148099281048",
+    "lang": "pt",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 30251
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112496437145616713",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @mariamamorango: \"você é a favor do aborto pq não foi abortada\" \n\nse eu tivesse consciência dentro do útero tinha me enforcad0 com o cor…"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 30033,
+        "height": 358,
+        "media_key": "13_2098136221021036544",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2098136221021036544/img/FLbVDRTiSQBjZAUi.jpg",
+        "public_metrics": {
+          "view_count": 1866144
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2098136221021036544/vid/avc1/352x270/xIrMPGasr42pix2m.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2098136221021036544/vid/avc1/468x358/tfvn0uhvQEeBoFxu.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2098136221021036544/pl/Hd_2RQs-Fm3z7VD-.m3u8?v=5ce"
+          }
+        ],
+        "width": 468
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1641968587102621696",
+        "conversation_id": "2112838148099281048",
+        "created_at": "2026-10-21T09:27:23.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T10:27:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112838148099281048"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1885023730050482179",
+              "start": 3,
+              "username": "mariamamorango"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112838148099281048",
+        "lang": "pt",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 30251
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112496437145616713",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @mariamamorango: \"você é a favor do aborto pq não foi abortada\" \n\nse eu tivesse consciência dentro do útero tinha me enforcad0 com o cor…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2098136221021036544"
+          ],
+          "media_source_tweet_id": [
+            "2098136334141464969"
+          ]
+        },
+        "author_id": "1885023730050482179",
+        "conversation_id": "2112496437145616713",
+        "created_at": "2026-10-20T10:49:33.000Z",
+        "display_text_range": [
+          0,
+          157
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T11:49:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112496437145616713"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/QAAzUGc0ia",
+              "end": 157,
+              "expanded_url": "https://x.com/acervodoguinhos/status/2098136334141464969/video/1",
+              "media_key": "13_2098136221021036544",
+              "start": 134,
+              "url": "https://t.co/QAAzUGc0ia"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112496437145616713",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "13_2098136221021036544"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2577,
+          "impression_count": 553350,
+          "like_count": 113520,
+          "quote_count": 937,
+          "reply_count": 300,
+          "retweet_count": 30251
+        },
+        "reply_settings": "everyone",
+        "text": "\"você é a favor do aborto pq não foi abortada\" \n\nse eu tivesse consciência dentro do útero tinha me enforcad0 com o cordão umbilical  https://t.co/QAAzUGc0ia"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-04-01T01:00:11.000Z",
+        "description": "只回fo感兴趣的\nNGL https://t.co/Dhfap4dheT\n防炸@0voki33Me2",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 39,
+                "username": "0voki33Me2"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/0voki33me",
+                "end": 36,
+                "expanded_url": "https://ngl.link/0voki33me",
+                "start": 13,
+                "url": "https://t.co/Dhfap4dheT"
+              }
+            ]
+          }
+        },
+        "id": "1641968587102621696",
+        "is_identity_verified": false,
+        "location": "可以叫我静",
+        "most_recent_tweet_id": "2112838148099281048",
+        "name": "4w4y",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1641968587102621696/1771696358",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2025267837263380484/sO1VN491_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 905,
+          "following_count": 845,
+          "like_count": 7793,
+          "listed_count": 0,
+          "media_count": 408,
+          "tweet_count": 7831
+        },
+        "url": "",
+        "username": "0voki33Me",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-30T17:54:25.000Z",
+        "description": "ㅤㅤ   𝙣𝙖.𝙧𝙪.𝙩𝙤 - i want to be the ℎ𝑜𝑘𝑎𝑔𝑒, ᴅᴀᴛᴛᴇʙᴀʏᴏ!",
+        "id": "1885023730050482179",
+        "is_identity_verified": false,
+        "location": "d/ela - only army.",
+        "most_recent_tweet_id": "2112719603524903211",
+        "name": "mah⁷ ꩜ é 13 ⭐ VAI VER O BTS",
+        "pinned_tweet_id": "2097088189617889688",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1885023730050482179/1774478621",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2094951615409147908/bPJWaRRz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12573,
+          "following_count": 10565,
+          "like_count": 21566,
+          "listed_count": 23,
+          "media_count": 3607,
+          "tweet_count": 16864
+        },
+        "url": "",
+        "username": "mariamamorango",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

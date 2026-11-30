@@ -1,0 +1,694 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2109744745652097025",
+        "3_2109744777340018688"
+      ],
+      "media_source_tweet_id": [
+        "2109745046354375120",
+        "2109745046354375120"
+      ]
+    },
+    "author_id": "1641968587102621696",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Television shows from around the world",
+          "id": "3",
+          "name": "TV Shows"
+        },
+        "entity": {
+          "description": "Mild-mannered high school chemistry teacher Walter White thinks his life can't get much worse. His salary barely makes ends meet, a situation not likely to improve once his pregnant wife gives birth, and their teenage son is battling cerebral palsy. But Walter is dumbstruck when he learns he has terminal cancer. Realizing that his illness probably will ruin his family financially, Walter makes a desperate bid to earn as much money as he can in the time he has left by turning an old RV into a meth lab on wheels.",
+          "id": "10000503832",
+          "name": "Breaking Bad"
+        }
+      },
+      {
+        "domain": {
+          "description": "Television shows from around the world",
+          "id": "3",
+          "name": "TV Shows"
+        },
+        "entity": {
+          "id": "10031727438",
+          "name": "Breaking Bad"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Television",
+          "id": "1072937043393560576",
+          "name": "Television"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1263551484706213889",
+          "name": "Breaking Bad"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1276514328007467008",
+          "name": "Movies & TV"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1281303495421784065",
+          "name": "Dark drama"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1281304160487370752",
+          "name": "Drama TV"
+        }
+      },
+      {
+        "domain": {
+          "description": "For global/conceptual TV shows without localization.",
+          "id": "172",
+          "name": "Global TV Show"
+        },
+        "entity": {
+          "id": "1263551484706213889",
+          "name": "Breaking Bad"
+        }
+      }
+    ],
+    "conversation_id": "2109943740978823606",
+    "created_at": "2026-10-13T09:46:03.000Z",
+    "display_text_range": [
+      0,
+      111
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-13T10:46:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109943740978823606"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "293807001",
+          "start": 3,
+          "username": "sboficial"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/yM4c5bw47O",
+          "end": 111,
+          "expanded_url": "https://x.com/sboficial/status/2109745046354375120/photo/1",
+          "media_key": "3_2109744745652097025",
+          "start": 88,
+          "url": "https://t.co/yM4c5bw47O"
+        },
+        {
+          "display_url": "pic.x.com/yM4c5bw47O",
+          "end": 111,
+          "expanded_url": "https://x.com/sboficial/status/2109745046354375120/photo/1",
+          "media_key": "3_2109744777340018688",
+          "start": 88,
+          "url": "https://t.co/yM4c5bw47O"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109943740978823606",
+    "lang": "pt",
+    "media_metadata": [
+      {
+        "media_key": "3_2109744745652097025"
+      },
+      {
+        "media_key": "3_2109744777340018688"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2437
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109745046354375120",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @sboficial: 🚨 Morre aos 34 anos o ator RJ Mitte, o Walter White Jr. de Breaking Bad. https://t.co/yM4c5bw47O"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1537,
+        "media_key": "3_2109744745652097025",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUdRqxNXEAEKi2x.jpg",
+        "width": 1537
+      },
+      {
+        "height": 2276,
+        "media_key": "3_2109744777340018688",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUdRsnQWYAAiky5.jpg",
+        "width": 2276
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109744745652097025",
+            "3_2109744777340018688"
+          ],
+          "media_source_tweet_id": [
+            "2109745046354375120",
+            "2109745046354375120"
+          ]
+        },
+        "author_id": "1641968587102621696",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "description": "Mild-mannered high school chemistry teacher Walter White thinks his life can't get much worse. His salary barely makes ends meet, a situation not likely to improve once his pregnant wife gives birth, and their teenage son is battling cerebral palsy. But Walter is dumbstruck when he learns he has terminal cancer. Realizing that his illness probably will ruin his family financially, Walter makes a desperate bid to earn as much money as he can in the time he has left by turning an old RV into a meth lab on wheels.",
+              "id": "10000503832",
+              "name": "Breaking Bad"
+            }
+          },
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "id": "10031727438",
+              "name": "Breaking Bad"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Television",
+              "id": "1072937043393560576",
+              "name": "Television"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1263551484706213889",
+              "name": "Breaking Bad"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1276514328007467008",
+              "name": "Movies & TV"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1281303495421784065",
+              "name": "Dark drama"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1281304160487370752",
+              "name": "Drama TV"
+            }
+          },
+          {
+            "domain": {
+              "description": "For global/conceptual TV shows without localization.",
+              "id": "172",
+              "name": "Global TV Show"
+            },
+            "entity": {
+              "id": "1263551484706213889",
+              "name": "Breaking Bad"
+            }
+          }
+        ],
+        "conversation_id": "2109943740978823606",
+        "created_at": "2026-10-13T09:46:03.000Z",
+        "display_text_range": [
+          0,
+          111
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T10:46:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109943740978823606"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "293807001",
+              "start": 3,
+              "username": "sboficial"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/yM4c5bw47O",
+              "end": 111,
+              "expanded_url": "https://x.com/sboficial/status/2109745046354375120/photo/1",
+              "media_key": "3_2109744745652097025",
+              "start": 88,
+              "url": "https://t.co/yM4c5bw47O"
+            },
+            {
+              "display_url": "pic.x.com/yM4c5bw47O",
+              "end": 111,
+              "expanded_url": "https://x.com/sboficial/status/2109745046354375120/photo/1",
+              "media_key": "3_2109744777340018688",
+              "start": 88,
+              "url": "https://t.co/yM4c5bw47O"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109943740978823606",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "3_2109744745652097025"
+          },
+          {
+            "media_key": "3_2109744777340018688"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2437
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109745046354375120",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @sboficial: 🚨 Morre aos 34 anos o ator RJ Mitte, o Walter White Jr. de Breaking Bad. https://t.co/yM4c5bw47O"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109744745652097025",
+            "3_2109744777340018688"
+          ]
+        },
+        "author_id": "293807001",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "description": "Mild-mannered high school chemistry teacher Walter White thinks his life can't get much worse. His salary barely makes ends meet, a situation not likely to improve once his pregnant wife gives birth, and their teenage son is battling cerebral palsy. But Walter is dumbstruck when he learns he has terminal cancer. Realizing that his illness probably will ruin his family financially, Walter makes a desperate bid to earn as much money as he can in the time he has left by turning an old RV into a meth lab on wheels.",
+              "id": "10000503832",
+              "name": "Breaking Bad"
+            }
+          },
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "id": "10031727438",
+              "name": "Breaking Bad"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "News Categories like Entertainment or Technology",
+              "id": "69",
+              "name": "News Vertical"
+            },
+            "entity": {
+              "description": "Entertainment News",
+              "id": "840160477514612736",
+              "name": "Entertainment news"
+            }
+          },
+          {
+            "domain": {
+              "description": "A movie genre like Action",
+              "id": "87",
+              "name": "Movie Genre"
+            },
+            "entity": {
+              "id": "1276514328007467008",
+              "name": "Movies & TV"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839544274442051584",
+              "name": "Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Entertainment News",
+              "id": "840160477514612736",
+              "name": "Entertainment news"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Television",
+              "id": "1072937043393560576",
+              "name": "Television"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1263551484706213889",
+              "name": "Breaking Bad"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1276514328007467008",
+              "name": "Movies & TV"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1281303495421784065",
+              "name": "Dark drama"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1281304160487370752",
+              "name": "Drama TV"
+            }
+          },
+          {
+            "domain": {
+              "description": "For global/conceptual TV shows without localization.",
+              "id": "172",
+              "name": "Global TV Show"
+            },
+            "entity": {
+              "id": "1263551484706213889",
+              "name": "Breaking Bad"
+            }
+          }
+        ],
+        "conversation_id": "2109745046354375120",
+        "created_at": "2026-10-12T20:36:30.000Z",
+        "display_text_range": [
+          0,
+          72
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T21:36:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109745046354375120"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/yM4c5bw47O",
+              "end": 96,
+              "expanded_url": "https://x.com/sboficial/status/2109745046354375120/photo/1",
+              "media_key": "3_2109744745652097025",
+              "start": 73,
+              "url": "https://t.co/yM4c5bw47O"
+            },
+            {
+              "display_url": "pic.x.com/yM4c5bw47O",
+              "end": 96,
+              "expanded_url": "https://x.com/sboficial/status/2109745046354375120/photo/1",
+              "media_key": "3_2109744777340018688",
+              "start": 73,
+              "url": "https://t.co/yM4c5bw47O"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109745046354375120",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "3_2109744745652097025"
+          },
+          {
+            "media_key": "3_2109744777340018688"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "🚨 Morre aos 34 anos o ator RJ Mitte, o Walter White Jr. de Breaking Bad."
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2823,
+          "impression_count": 3682909,
+          "like_count": 70499,
+          "quote_count": 3186,
+          "reply_count": 1160,
+          "retweet_count": 2437
+        },
+        "reply_settings": "everyone",
+        "text": "🚨 Morre aos 34 anos o ator RJ Mitte, o Walter White Jr. de Breaking Bad. https://t.co/yM4c5bw47O"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-04-01T01:00:11.000Z",
+        "description": "只回fo感兴趣的",
+        "id": "1641968587102621696",
+        "is_identity_verified": false,
+        "location": "可以叫我静",
+        "most_recent_tweet_id": "2109943740978823606",
+        "name": "4w4y",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1641968587102621696/1771696358",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2025267837263380484/sO1VN491_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 879,
+          "following_count": 1133,
+          "like_count": 7559,
+          "listed_count": 0,
+          "media_count": 392,
+          "tweet_count": 7661
+        },
+        "url": "",
+        "username": "0voki33Me",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-05-06T00:49:54.000Z",
+        "description": "Tudo 𝗦o𝗕re cultura pop em um só lugar!\n\n📧 sacsboficial@gmail.com",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "instagram.com/sboficial/",
+                "end": 23,
+                "expanded_url": "https://www.instagram.com/sboficial/",
+                "start": 0,
+                "url": "https://t.co/5mbfQtc3xJ"
+              }
+            ]
+          }
+        },
+        "id": "293807001",
+        "is_identity_verified": true,
+        "location": "São Paulo, Brasil",
+        "most_recent_tweet_id": "2109797388348977231",
+        "name": "SB",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/293807001/1765754918",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2035368409203130368/FKwyqiMn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1352708,
+          "following_count": 8530,
+          "like_count": 12490,
+          "listed_count": 1522,
+          "media_count": 30422,
+          "tweet_count": 34317
+        },
+        "url": "https://t.co/5mbfQtc3xJ",
+        "username": "sboficial",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

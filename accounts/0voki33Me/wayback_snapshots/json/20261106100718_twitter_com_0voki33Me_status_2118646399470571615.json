@@ -1,0 +1,242 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1641968587102621696",
+    "conversation_id": "2118646399470571615",
+    "created_at": "2026-11-06T10:07:18.000Z",
+    "display_text_range": [
+      0,
+      88
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T11:07:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118646399470571615"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1844773793778352128",
+          "start": 3,
+          "username": "sweettieecore"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118646399470571615",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3100
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118444353563787562",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @sweettieecore: i miss my lowest weight 😭😭 please come back im sorry i called you fat"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1641968587102621696",
+        "conversation_id": "2118646399470571615",
+        "created_at": "2026-11-06T10:07:18.000Z",
+        "display_text_range": [
+          0,
+          88
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T11:07:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118646399470571615"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1844773793778352128",
+              "start": 3,
+              "username": "sweettieecore"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118646399470571615",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3100
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118444353563787562",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @sweettieecore: i miss my lowest weight 😭😭 please come back im sorry i called you fat"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1844773793778352128",
+        "conversation_id": "2118444353563787562",
+        "created_at": "2026-11-05T20:44:27.000Z",
+        "display_text_range": [
+          0,
+          69
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T21:44:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118444353563787562"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2118444353563787562",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 200,
+          "impression_count": 214957,
+          "like_count": 17013,
+          "quote_count": 118,
+          "reply_count": 22,
+          "retweet_count": 3100
+        },
+        "reply_settings": "everyone",
+        "text": "i miss my lowest weight 😭😭 please come back im sorry i called you fat"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-04-01T01:00:11.000Z",
+        "description": "只回fo感兴趣的\nNGL https://t.co/Dhfap4dheT\n防炸@0voki33Me2",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 39,
+                "username": "0voki33Me2"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/0voki33me",
+                "end": 36,
+                "expanded_url": "https://ngl.link/0voki33me",
+                "start": 13,
+                "url": "https://t.co/Dhfap4dheT"
+              }
+            ]
+          }
+        },
+        "id": "1641968587102621696",
+        "is_identity_verified": false,
+        "location": "可以叫我静",
+        "most_recent_tweet_id": "2118646399470571615",
+        "name": "4w4y",
+        "pinned_tweet_id": "2112172734927212678",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1641968587102621696/1771696358",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2025267837263380484/sO1VN491_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 933,
+          "following_count": 735,
+          "like_count": 8103,
+          "listed_count": 0,
+          "media_count": 419,
+          "tweet_count": 8080
+        },
+        "url": "",
+        "username": "0voki33Me",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-10-11T16:15:44.000Z",
+        "description": "──୨୧⋆ ˚｡ ⋆💌୨ 𝑰𝒏𝒕𝒓𝒐𝒅𝒖𝒄𝒄𝒊𝒐𝒏 ୧💌⋆ ˚｡ ⋆୨୧ ── #edtwt ────\n✧･ﾟ: 20yrs ✧･ﾟ𝒗𝒆𝒈𝒆𝒕𝒂𝒓𝒊𝒂𝒏: 𐙚 ᰔ ₊˚⊹☆•★ 𝑰𝒇𝒃! ★•☆\n\n1° 𝒂𝒄𝒄: @sweettiecore",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 46,
+                "start": 40,
+                "tag": "edtwt"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 120,
+                "start": 107,
+                "username": "sweettiecore"
+              }
+            ]
+          }
+        },
+        "id": "1844773793778352128",
+        "is_identity_verified": false,
+        "location": "𝑳𝒃𝒎𝒊 17 - 𝑪𝒃𝒎𝒊",
+        "most_recent_tweet_id": "2118508931949441198",
+        "name": "𝑫𝒆𝒍𝒂𝒏𝒄𝒚",
+        "pinned_tweet_id": "2113437174397907412",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1844773793778352128/1792716783",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113433484047810560/beNlaoPn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 534,
+          "following_count": 480,
+          "like_count": 1187,
+          "listed_count": 0,
+          "media_count": 12,
+          "tweet_count": 387
+        },
+        "url": "",
+        "username": "sweettieecore",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

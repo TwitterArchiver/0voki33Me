@@ -1,0 +1,244 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1641968587102621696",
+    "conversation_id": "2112068317553000876",
+    "created_at": "2026-10-19T06:28:21.000Z",
+    "display_text_range": [
+      0,
+      65
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T07:28:21.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112068317553000876"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2106193473988952064",
+          "start": 3,
+          "username": "yu_huacs2"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112068317553000876",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112006073767035287",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @yu_huacs2: 对于每一个想死的人，我都建议你先把工作辞了，或者把学退了，先玩一个星期，然后你会发现该死的另有其人。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1641968587102621696",
+        "conversation_id": "2112068317553000876",
+        "created_at": "2026-10-19T06:28:21.000Z",
+        "display_text_range": [
+          0,
+          65
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T07:28:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112068317553000876"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2106193473988952064",
+              "start": 3,
+              "username": "yu_huacs2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112068317553000876",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112006073767035287",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @yu_huacs2: 对于每一个想死的人，我都建议你先把工作辞了，或者把学退了，先玩一个星期，然后你会发现该死的另有其人。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2106193473988952064",
+        "conversation_id": "2112006073767035287",
+        "created_at": "2026-10-19T02:21:01.000Z",
+        "display_text_range": [
+          0,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T03:21:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112006073767035287"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2112006073767035287",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 58,
+          "like_count": 9,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "对于每一个想死的人，我都建议你先把工作辞了，或者把学退了，先玩一个星期，然后你会发现该死的另有其人。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-04-01T01:00:11.000Z",
+        "description": "只回fo感兴趣的\nNGL https://t.co/Dhfap4dheT\n防炸@0voki33Me2",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 39,
+                "username": "0voki33Me2"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/0voki33me",
+                "end": 36,
+                "expanded_url": "https://ngl.link/0voki33me",
+                "start": 13,
+                "url": "https://t.co/Dhfap4dheT"
+              }
+            ]
+          }
+        },
+        "id": "1641968587102621696",
+        "is_identity_verified": false,
+        "location": "可以叫我静",
+        "most_recent_tweet_id": "2112068317553000876",
+        "name": "4w4y",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1641968587102621696/1771696358",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2025267837263380484/sO1VN491_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 902,
+          "following_count": 1144,
+          "like_count": 7747,
+          "listed_count": 0,
+          "media_count": 405,
+          "tweet_count": 7794
+        },
+        "url": "",
+        "username": "0voki33Me",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-03T01:25:04.000Z",
+        "description": "双相/准备复学中 成分复杂 ＃overdose！\nshanghai路上随机刷新的男婊子公路车技师\n热衷于公路车/宅系/男娘/少有cos内容 一个公路车技师 二次元/cosplay/摄影/割手/od\n喜欢的人@8964yekatinez    里账 @yuhuacs5570",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 23,
+                "start": 14,
+                "tag": "overdose"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 117,
+                "start": 103,
+                "username": "8964yekatinez"
+              },
+              {
+                "end": 136,
+                "start": 124,
+                "username": "yuhuacs5570"
+              }
+            ]
+          }
+        },
+        "id": "2106193473988952064",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112006073767035287",
+        "name": "余华成霜2.0",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2106193473988952064/1790991164",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106193858602356736/66WhKAjQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 123,
+          "following_count": 211,
+          "like_count": 755,
+          "listed_count": 0,
+          "media_count": 12,
+          "tweet_count": 65
+        },
+        "url": "",
+        "username": "yu_huacs2",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

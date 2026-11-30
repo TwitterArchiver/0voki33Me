@@ -1,0 +1,237 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1641968587102621696",
+    "conversation_id": "2125114817967235517",
+    "created_at": "2026-11-24T06:30:29.000Z",
+    "display_text_range": [
+      0,
+      50
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T07:30:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125114817967235517"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1538515169118195712",
+          "start": 3,
+          "username": "kammkhamm"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125114817967235517",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 688
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124775121999262121",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @kammkhamm: i be so sad when the drugs wear off"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1641968587102621696",
+        "conversation_id": "2125114817967235517",
+        "created_at": "2026-11-24T06:30:29.000Z",
+        "display_text_range": [
+          0,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T07:30:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125114817967235517"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1538515169118195712",
+              "start": 3,
+              "username": "kammkhamm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125114817967235517",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 688
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124775121999262121",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @kammkhamm: i be so sad when the drugs wear off"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1538515169118195712",
+        "conversation_id": "2124775121999262121",
+        "created_at": "2026-11-23T08:00:40.000Z",
+        "display_text_range": [
+          0,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T09:00:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124775121999262121"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2124775121999262121",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 111,
+          "impression_count": 29156,
+          "like_count": 2299,
+          "quote_count": 28,
+          "reply_count": 19,
+          "retweet_count": 688
+        },
+        "reply_settings": "everyone",
+        "text": "i be so sad when the drugs wear off"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-04-01T01:00:11.000Z",
+        "description": "只回fo感兴趣的\nNGL https://t.co/Dhfap4dheT\n防炸@0voki33Me2",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 39,
+                "username": "0voki33Me2"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/0voki33me",
+                "end": 36,
+                "expanded_url": "https://ngl.link/0voki33me",
+                "start": 13,
+                "url": "https://t.co/Dhfap4dheT"
+              }
+            ]
+          }
+        },
+        "id": "1641968587102621696",
+        "is_identity_verified": false,
+        "location": "可以叫我静",
+        "most_recent_tweet_id": "2125114817967235517",
+        "name": "4w4y",
+        "pinned_tweet_id": "2112172734927212678",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1641968587102621696/1771696358",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2025267837263380484/sO1VN491_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 947,
+          "following_count": 746,
+          "like_count": 8304,
+          "listed_count": 0,
+          "media_count": 431,
+          "tweet_count": 8404
+        },
+        "url": "",
+        "username": "0voki33Me",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-06-19T13:33:15.000Z",
+        "description": "thot daughter",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "instagram.com/kamkhamm?gwpx=…",
+                "end": 23,
+                "expanded_url": "https://www.instagram.com/kamkhamm?gwpx=M2I5Z2htaHdjNndl",
+                "start": 0,
+                "url": "https://t.co/sW44asiq0X"
+              }
+            ]
+          }
+        },
+        "id": "1538515169118195712",
+        "is_identity_verified": false,
+        "location": "venmo- kham811",
+        "most_recent_tweet_id": "2125108150407741495",
+        "name": "kam ~_~",
+        "pinned_tweet_id": "2124605839193334106",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1538515169118195712/1795264674",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124118975457959936/wpnKl39G_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 223,
+          "following_count": 87,
+          "like_count": 2011,
+          "listed_count": 0,
+          "media_count": 84,
+          "tweet_count": 2362
+        },
+        "url": "https://t.co/sW44asiq0X",
+        "username": "kammkhamm",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

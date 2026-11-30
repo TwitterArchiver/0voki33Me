@@ -1,0 +1,211 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1641968587102621696",
+    "conversation_id": "2110942845251310079",
+    "created_at": "2026-10-19T13:25:10.000Z",
+    "display_text_range": [
+      10,
+      52
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T14:25:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112173209282109610"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2082727251372847104",
+          "start": 0,
+          "username": "yume_034"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112173209282109610",
+    "in_reply_to_user_id": "2082727251372847104",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111034258005594550",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yume_034 才看到sry 丙泊酚没了pea 司来打包出100r，pea剂量多少我忘了回家了称一下"
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2111034258005594550].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2111034258005594550",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2111034258005594550"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1641968587102621696",
+        "conversation_id": "2110942845251310079",
+        "created_at": "2026-10-19T13:25:10.000Z",
+        "display_text_range": [
+          10,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T14:25:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112173209282109610"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2082727251372847104",
+              "start": 0,
+              "username": "yume_034"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112173209282109610",
+        "in_reply_to_user_id": "2082727251372847104",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111034258005594550",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yume_034 才看到sry 丙泊酚没了pea 司来打包出100r，pea剂量多少我忘了回家了称一下"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-04-01T01:00:11.000Z",
+        "description": "只回fo感兴趣的\nNGL https://t.co/Dhfap4dheT\n防炸@0voki33Me2",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 39,
+                "username": "0voki33Me2"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/0voki33me",
+                "end": 36,
+                "expanded_url": "https://ngl.link/0voki33me",
+                "start": 13,
+                "url": "https://t.co/Dhfap4dheT"
+              }
+            ]
+          }
+        },
+        "id": "1641968587102621696",
+        "is_identity_verified": false,
+        "location": "可以叫我静",
+        "most_recent_tweet_id": "2112173209282109610",
+        "name": "4w4y",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1641968587102621696/1771696358",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2025267837263380484/sO1VN491_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 902,
+          "following_count": 837,
+          "like_count": 7750,
+          "listed_count": 0,
+          "media_count": 405,
+          "tweet_count": 7800
+        },
+        "url": "",
+        "username": "0voki33Me",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-30T07:19:51.000Z",
+        "description": "可以叫我梦境！友跨顺女，焦虑抑郁（程度成疑），可以找我聊天喵，直fo就是眼熟你喜欢你😽，查成分回fo\n正在寻找活着的意义...",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/qi56064",
+                "end": 23,
+                "expanded_url": "https://ngl.link/qi56064",
+                "start": 0,
+                "url": "https://t.co/yyjHf709bL"
+              }
+            ]
+          }
+        },
+        "id": "2082727251372847104",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110416398824669640",
+        "name": "🦋2.0",
+        "pinned_tweet_id": "2082737344374006148",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2082727251372847104/1785396639",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082730573668536320/LAcfOek0_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 335,
+          "following_count": 337,
+          "like_count": 635,
+          "listed_count": 0,
+          "media_count": 56,
+          "tweet_count": 1621
+        },
+        "url": "https://t.co/yyjHf709bL",
+        "username": "yume_034",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

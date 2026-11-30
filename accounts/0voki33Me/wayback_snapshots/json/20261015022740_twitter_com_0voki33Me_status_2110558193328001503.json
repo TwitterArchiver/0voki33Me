@@ -1,0 +1,568 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2109612427050627072"
+      ],
+      "media_source_tweet_id": [
+        "2109612990375010366"
+      ]
+    },
+    "author_id": "1641968587102621696",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to Pets such as pet food, toys, cleaning",
+          "id": "1557697078762958848",
+          "name": "Pet Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "1326539256244838401",
+          "name": "Rabbits"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "839543325212319744",
+          "name": "Animals"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Pets",
+          "id": "852262932607926273",
+          "name": "Pets"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1326539256244838401",
+          "name": "Rabbits"
+        }
+      }
+    ],
+    "conversation_id": "2110558193328001503",
+    "created_at": "2026-10-15T02:27:40.000Z",
+    "display_text_range": [
+      0,
+      55
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-15T03:27:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110558193328001503"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2522009265",
+          "start": 3,
+          "username": "nyanz365"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/IJgSX4X3oy",
+          "end": 55,
+          "expanded_url": "https://x.com/Prairie20210108/status/2109612990375010366/video/1",
+          "media_key": "13_2109612427050627072",
+          "start": 32,
+          "url": "https://t.co/IJgSX4X3oy"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110558193328001503",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "13_2109612427050627072"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 505
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110227418812477696",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @nyanz365: うさぎを吸い続ける猫が可愛すぎる😂 https://t.co/IJgSX4X3oy"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 3800,
+        "height": 3840,
+        "media_key": "13_2109612427050627072",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2109612427050627072/img/SUf8KwoQC5Ir6Djl.jpg",
+        "public_metrics": {
+          "view_count": 184355
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2109612427050627072/vid/avc1/720x1280/ILzs-_GPE-8Z8dyD.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2109612427050627072/pl/IWtqDYLyIrCbkU24.m3u8"
+          },
+          {
+            "bit_rate": 25128000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2109612427050627072/vid/avc1/2160x3840/0eirdn13hVrT_AwF.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2109612427050627072/vid/avc1/480x852/Hz5bmspFCZKUTRXa.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2109612427050627072/vid/avc1/1080x1920/IrSNkFHemWDjxSm-.mp4"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2109612427050627072/vid/avc1/320x568/FGRm99B7awO_XnEj.mp4"
+          }
+        ],
+        "width": 2160
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2109612427050627072"
+          ],
+          "media_source_tweet_id": [
+            "2109612990375010366"
+          ]
+        },
+        "author_id": "1641968587102621696",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to Pets such as pet food, toys, cleaning",
+              "id": "1557697078762958848",
+              "name": "Pet Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "1326539256244838401",
+              "name": "Rabbits"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839543325212319744",
+              "name": "Animals"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Pets",
+              "id": "852262932607926273",
+              "name": "Pets"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1326539256244838401",
+              "name": "Rabbits"
+            }
+          }
+        ],
+        "conversation_id": "2110558193328001503",
+        "created_at": "2026-10-15T02:27:40.000Z",
+        "display_text_range": [
+          0,
+          55
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T03:27:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110558193328001503"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2522009265",
+              "start": 3,
+              "username": "nyanz365"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/IJgSX4X3oy",
+              "end": 55,
+              "expanded_url": "https://x.com/Prairie20210108/status/2109612990375010366/video/1",
+              "media_key": "13_2109612427050627072",
+              "start": 32,
+              "url": "https://t.co/IJgSX4X3oy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110558193328001503",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2109612427050627072"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 505
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110227418812477696",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @nyanz365: うさぎを吸い続ける猫が可愛すぎる😂 https://t.co/IJgSX4X3oy"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2109612427050627072"
+          ],
+          "media_source_tweet_id": [
+            "2109612990375010366"
+          ]
+        },
+        "author_id": "2522009265",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to Pets such as pet food, toys, cleaning",
+              "id": "1557697078762958848",
+              "name": "Pet Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "1326539256244838401",
+              "name": "Rabbits"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839543325212319744",
+              "name": "Animals"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Pets",
+              "id": "852262932607926273",
+              "name": "Pets"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1326539256244838401",
+              "name": "Rabbits"
+            }
+          }
+        ],
+        "conversation_id": "2110227418812477696",
+        "created_at": "2026-10-14T04:33:17.000Z",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T05:33:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110227418812477696"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/IJgSX4X3oy",
+              "end": 41,
+              "expanded_url": "https://x.com/Prairie20210108/status/2109612990375010366/video/1",
+              "media_key": "13_2109612427050627072",
+              "start": 18,
+              "url": "https://t.co/IJgSX4X3oy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110227418812477696",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2109612427050627072"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 426,
+          "impression_count": 75683,
+          "like_count": 4529,
+          "quote_count": 49,
+          "reply_count": 14,
+          "retweet_count": 505
+        },
+        "reply_settings": "everyone",
+        "text": "うさぎを吸い続ける猫が可愛すぎる😂 https://t.co/IJgSX4X3oy"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2109612427050627072"
+          ]
+        },
+        "author_id": "1541056625351720961",
+        "conversation_id": "2109612990375010366",
+        "created_at": "2026-10-12T11:51:46.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T12:51:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109612990375010366"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/yhW8k3ljUJ",
+              "end": 31,
+              "expanded_url": "https://x.com/Prairie20210108/status/2109612990375010366/video/1",
+              "media_key": "13_2109612427050627072",
+              "start": 8,
+              "url": "https://t.co/yhW8k3ljUJ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109612990375010366",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2109612427050627072"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2243,
+          "impression_count": 592635,
+          "like_count": 37130,
+          "quote_count": 222,
+          "reply_count": 49,
+          "retweet_count": 3334
+        },
+        "reply_settings": "everyone",
+        "text": "ウサ吸いします https://t.co/yhW8k3ljUJ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-04-01T01:00:11.000Z",
+        "description": "只回fo感兴趣的\nNGL https://t.co/Dhfap4dheT\n防炸@0voki33Me2",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 39,
+                "username": "0voki33Me2"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/0voki33me",
+                "end": 36,
+                "expanded_url": "https://ngl.link/0voki33me",
+                "start": 13,
+                "url": "https://t.co/Dhfap4dheT"
+              }
+            ]
+          }
+        },
+        "id": "1641968587102621696",
+        "is_identity_verified": false,
+        "location": "可以叫我静",
+        "most_recent_tweet_id": "2110558193328001503",
+        "name": "4w4y",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1641968587102621696/1771696358",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2025267837263380484/sO1VN491_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 895,
+          "following_count": 1134,
+          "like_count": 7603,
+          "listed_count": 0,
+          "media_count": 394,
+          "tweet_count": 7697
+        },
+        "url": "",
+        "username": "0voki33Me",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2014-05-01T21:50:38.000Z",
+        "description": "",
+        "id": "2522009265",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110538369193390543",
+        "name": "猫しか勝たん",
+        "pinned_tweet_id": "2057067081431163364",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2522009265/1785152661",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2081706937276903424/0-BZduZS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 328014,
+          "following_count": 0,
+          "like_count": 664,
+          "listed_count": 200,
+          "media_count": 157,
+          "tweet_count": 180
+        },
+        "url": "",
+        "username": "nyanz365",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,363 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2110667901057277952"
+      ],
+      "media_source_tweet_id": [
+        "2110668024533664030"
+      ]
+    },
+    "author_id": "1641968587102621696",
+    "conversation_id": "2110737880641687735",
+    "created_at": "2026-10-15T14:21:41.000Z",
+    "display_text_range": [
+      0,
+      37
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-15T15:21:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110737880641687735"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1490411959749169153",
+          "start": 3,
+          "username": "dontbuy_"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/qGBSVex8bW",
+          "end": 37,
+          "expanded_url": "https://x.com/dontbuy_/status/2110668024533664030/video/1",
+          "media_key": "13_2110667901057277952",
+          "start": 14,
+          "url": "https://t.co/qGBSVex8bW"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110737880641687735",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "13_2110667901057277952"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 33
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110668024533664030",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @dontbuy_: https://t.co/qGBSVex8bW"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 14975,
+        "height": 1080,
+        "media_key": "13_2110667901057277952",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2110667901057277952/img/rOORytqB4R6OS-FQ.jpg",
+        "public_metrics": {
+          "view_count": 745
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2110667901057277952/vid/avc1/404x270/P812f8djsITql0I4.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2110667901057277952/vid/avc1/1622x1080/PO0G2SLml9_UhMu1.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2110667901057277952/vid/avc1/540x360/OZAp77lMkfCJpSPV.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2110667901057277952/pl/ACGSRF-eqKnomWYW.m3u8?v=cfc"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2110667901057277952/vid/avc1/1080x720/vbpGV9sDCk7cfBO7.mp4"
+          }
+        ],
+        "width": 1622
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2110667901057277952"
+          ],
+          "media_source_tweet_id": [
+            "2110668024533664030"
+          ]
+        },
+        "author_id": "1641968587102621696",
+        "conversation_id": "2110737880641687735",
+        "created_at": "2026-10-15T14:21:41.000Z",
+        "display_text_range": [
+          0,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T15:21:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110737880641687735"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1490411959749169153",
+              "start": 3,
+              "username": "dontbuy_"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/qGBSVex8bW",
+              "end": 37,
+              "expanded_url": "https://x.com/dontbuy_/status/2110668024533664030/video/1",
+              "media_key": "13_2110667901057277952",
+              "start": 14,
+              "url": "https://t.co/qGBSVex8bW"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110737880641687735",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2110667901057277952"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 33
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110668024533664030",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @dontbuy_: https://t.co/qGBSVex8bW"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2110667901057277952"
+          ]
+        },
+        "author_id": "1490411959749169153",
+        "conversation_id": "2110668024533664030",
+        "created_at": "2026-10-15T09:44:06.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T10:44:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110668024533664030"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/qGBSVex8bW",
+              "end": 23,
+              "expanded_url": "https://x.com/dontbuy_/status/2110668024533664030/video/1",
+              "media_key": "13_2110667901057277952",
+              "start": 0,
+              "url": "https://t.co/qGBSVex8bW"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110668024533664030",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2110667901057277952"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 26,
+          "impression_count": 2261,
+          "like_count": 237,
+          "quote_count": 2,
+          "reply_count": 1,
+          "retweet_count": 33
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/qGBSVex8bW"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-04-01T01:00:11.000Z",
+        "description": "只回fo感兴趣的\nNGL https://t.co/Dhfap4dheT\n防炸@0voki33Me2",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 39,
+                "username": "0voki33Me2"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/0voki33me",
+                "end": 36,
+                "expanded_url": "https://ngl.link/0voki33me",
+                "start": 13,
+                "url": "https://t.co/Dhfap4dheT"
+              }
+            ]
+          }
+        },
+        "id": "1641968587102621696",
+        "is_identity_verified": false,
+        "location": "可以叫我静",
+        "most_recent_tweet_id": "2110737880641687735",
+        "name": "4w4y",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1641968587102621696/1771696358",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2025267837263380484/sO1VN491_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 898,
+          "following_count": 1141,
+          "like_count": 7646,
+          "listed_count": 0,
+          "media_count": 400,
+          "tweet_count": 7732
+        },
+        "url": "",
+        "username": "0voki33Me",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-02-06T19:48:04.000Z",
+        "description": "Artist\nThank you for collecting\n\nhttps://t.co/psOdtNsOab\n\nhttps://t.co/4VkvNRsEAm\n\nhttps://t.co/4XcTGwKGXs",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "superrare.com/dontbuy_",
+                "end": 56,
+                "expanded_url": "https://superrare.com/dontbuy_",
+                "start": 33,
+                "url": "https://t.co/psOdtNsOab"
+              },
+              {
+                "display_url": "project.daily.xyz/artist/dont-buy",
+                "end": 81,
+                "expanded_url": "https://project.daily.xyz/artist/dont-buy",
+                "start": 58,
+                "url": "https://t.co/4VkvNRsEAm"
+              },
+              {
+                "display_url": "objkt.com/@dontbuy",
+                "end": 106,
+                "expanded_url": "https://objkt.com/@dontbuy",
+                "start": 83,
+                "url": "https://t.co/4XcTGwKGXs"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/dontbuy",
+                "end": 23,
+                "expanded_url": "https://linktr.ee/dontbuy",
+                "start": 0,
+                "url": "https://t.co/bAfouU6PIO"
+              }
+            ]
+          }
+        },
+        "id": "1490411959749169153",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110668024533664030",
+        "name": "don't Buy",
+        "pinned_tweet_id": "1840111292868096039",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1490411959749169153/1791766185",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1704928056836554752/MTyl4U0k_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 23250,
+          "following_count": 2730,
+          "like_count": 74372,
+          "listed_count": 209,
+          "media_count": 2778,
+          "tweet_count": 24321
+        },
+        "url": "https://t.co/bAfouU6PIO",
+        "username": "dontbuy_",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

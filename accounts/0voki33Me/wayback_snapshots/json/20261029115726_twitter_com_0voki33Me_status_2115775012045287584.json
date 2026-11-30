@@ -1,0 +1,276 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1641968587102621696",
+    "conversation_id": "2115775012045287584",
+    "created_at": "2026-10-29T11:57:26.000Z",
+    "display_text_range": [
+      0,
+      67
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-29T12:57:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115775012045287584"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2106601864955621376",
+          "start": 3,
+          "username": "jinjinjinxl"
+        },
+        {
+          "end": 28,
+          "id": "1916330837664272385",
+          "start": 17,
+          "username": "ChenY99367"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115775012045287584",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 5
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115356954403148062",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @jinjinjinxl: @ChenY99367 有钱人又o又割没事，一边割一边o一边炫富再来句不想要钱要爱那真是死妈死全家了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1641968587102621696",
+        "conversation_id": "2115775012045287584",
+        "created_at": "2026-10-29T11:57:26.000Z",
+        "display_text_range": [
+          0,
+          67
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T12:57:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115775012045287584"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2106601864955621376",
+              "start": 3,
+              "username": "jinjinjinxl"
+            },
+            {
+              "end": 28,
+              "id": "1916330837664272385",
+              "start": 17,
+              "username": "ChenY99367"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115775012045287584",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115356954403148062",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @jinjinjinxl: @ChenY99367 有钱人又o又割没事，一边割一边o一边炫富再来句不想要钱要爱那真是死妈死全家了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2106601864955621376",
+        "conversation_id": "2115310550448214356",
+        "created_at": "2026-10-28T08:16:14.000Z",
+        "display_text_range": [
+          12,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T09:16:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115356954403148062"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1916330837664272385",
+              "start": 0,
+              "username": "ChenY99367"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115356954403148062",
+        "in_reply_to_user_id": "1916330837664272385",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 722,
+          "like_count": 73,
+          "quote_count": 2,
+          "reply_count": 0,
+          "retweet_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115310550448214356",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ChenY99367 有钱人又o又割没事，一边割一边o一边炫富再来句不想要钱要爱那真是死妈死全家了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-04-01T01:00:11.000Z",
+        "description": "只回fo感兴趣的\nNGL https://t.co/Dhfap4dheT\n防炸@0voki33Me2",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 39,
+                "username": "0voki33Me2"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/0voki33me",
+                "end": 36,
+                "expanded_url": "https://ngl.link/0voki33me",
+                "start": 13,
+                "url": "https://t.co/Dhfap4dheT"
+              }
+            ]
+          }
+        },
+        "id": "1641968587102621696",
+        "is_identity_verified": false,
+        "location": "可以叫我静",
+        "most_recent_tweet_id": "2115775012045287584",
+        "name": "4w4y",
+        "pinned_tweet_id": "2112172734927212678",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1641968587102621696/1771696358",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2025267837263380484/sO1VN491_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 927,
+          "following_count": 729,
+          "like_count": 7934,
+          "listed_count": 0,
+          "media_count": 416,
+          "tweet_count": 7957
+        },
+        "url": "",
+        "username": "0voki33Me",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-04T04:29:14.000Z",
+        "description": "上海浦东 头像是本人\n1i/4i/拉拉\n我就是一个什么都可以什么都让我感觉爽的人\n给所有人发私信都不是为了约炮我只是爱聊天\n但是可以和我恋爱😣🥰（白日梦中）",
+        "id": "2106601864955621376",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115773349360226333",
+        "name": "jinjinjin",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106602762385690624/oSkJNOrA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3,
+          "following_count": 79,
+          "like_count": 626,
+          "listed_count": 0,
+          "media_count": 28,
+          "tweet_count": 249
+        },
+        "url": "",
+        "username": "jinjinjinxl",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-04-27T03:18:11.000Z",
+        "description": "",
+        "id": "1916330837664272385",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2115729453628133713",
+        "name": "小斐",
+        "pinned_tweet_id": "2108139209794179545",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111713775258923008/QOT0HoHu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 69,
+          "following_count": 193,
+          "like_count": 127,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 71
+        },
+        "url": "",
+        "username": "ChenY99367",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

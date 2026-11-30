@@ -1,0 +1,252 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1641968587102621696",
+    "conversation_id": "2125371700728799239",
+    "created_at": "2026-11-24T23:31:15.000Z",
+    "display_text_range": [
+      0,
+      43
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T00:31:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2125371700728799239"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 43,
+          "id": "2074936970610987008",
+          "start": 28,
+          "username": "NicoleTravabgk"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/6UYKege27F",
+          "end": 67,
+          "expanded_url": "https://x.com/0voki33Me/status/2125371700728799239/photo/1",
+          "media_key": "3_2125371477784702976",
+          "start": 44,
+          "url": "https://t.co/6UYKege27F"
+        },
+        {
+          "display_url": "pic.x.com/6UYKege27F",
+          "end": 67,
+          "expanded_url": "https://x.com/0voki33Me/status/2125371700728799239/photo/2",
+          "media_key": "3_2125371477793116160",
+          "start": 44,
+          "url": "https://t.co/6UYKege27F"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125371700728799239",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2125371477784702976"
+      },
+      {
+        "media_key": "3_2125371477793116160"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "前阵子中的小黄烟，一直忘记帮人家发了啊啊。。快来买小黄烟@NicoleTravabgk https://t.co/6UYKege27F"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1641968587102621696",
+        "conversation_id": "2125371700728799239",
+        "created_at": "2026-11-24T23:31:15.000Z",
+        "display_text_range": [
+          0,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T00:31:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125371700728799239"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 43,
+              "id": "2074936970610987008",
+              "start": 28,
+              "username": "NicoleTravabgk"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/6UYKege27F",
+              "end": 67,
+              "expanded_url": "https://x.com/0voki33Me/status/2125371700728799239/photo/1",
+              "media_key": "3_2125371477784702976",
+              "start": 44,
+              "url": "https://t.co/6UYKege27F"
+            },
+            {
+              "display_url": "pic.x.com/6UYKege27F",
+              "end": 67,
+              "expanded_url": "https://x.com/0voki33Me/status/2125371700728799239/photo/2",
+              "media_key": "3_2125371477793116160",
+              "start": 44,
+              "url": "https://t.co/6UYKege27F"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125371700728799239",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125371477784702976"
+          },
+          {
+            "media_key": "3_2125371477793116160"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "前阵子中的小黄烟，一直忘记帮人家发了啊啊。。快来买小黄烟@NicoleTravabgk https://t.co/6UYKege27F"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-04-01T01:00:11.000Z",
+        "description": "只回fo感兴趣的\nNGL https://t.co/Dhfap4dheT\n防炸@0voki33Me2",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 39,
+                "username": "0voki33Me2"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/0voki33me",
+                "end": 36,
+                "expanded_url": "https://ngl.link/0voki33me",
+                "start": 13,
+                "url": "https://t.co/Dhfap4dheT"
+              }
+            ]
+          }
+        },
+        "id": "1641968587102621696",
+        "is_identity_verified": false,
+        "location": "可以叫我静",
+        "most_recent_tweet_id": "2125371700728799239",
+        "name": "4w4y",
+        "pinned_tweet_id": "2112172734927212678",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1641968587102621696/1771696358",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2025267837263380484/sO1VN491_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 954,
+          "following_count": 747,
+          "like_count": 8331,
+          "listed_count": 0,
+          "media_count": 434,
+          "tweet_count": 8438
+        },
+        "url": "",
+        "username": "0voki33Me",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-08T19:23:10.000Z",
+        "description": "杀不死我的，只会让我更加强大\n平等交流社区/实验科研/药物科普/rc出售\n逃生仓：@QuantumStrr9uy\ntg群：https://t.co/6dIV2Getm3\n购买频道：https://t.co/iotvF7pLoK",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 56,
+                "start": 41,
+                "username": "QuantumStrr9uy"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "t.me/+gjb2OqUsan1jO…",
+                "end": 84,
+                "expanded_url": "https://t.me/+gjb2OqUsan1jOGNl",
+                "start": 61,
+                "url": "https://t.co/6dIV2Getm3"
+              },
+              {
+                "display_url": "t.me/pingjingluo",
+                "end": 113,
+                "expanded_url": "https://t.me/pingjingluo",
+                "start": 90,
+                "url": "https://t.co/iotvF7pLoK"
+              }
+            ]
+          }
+        },
+        "id": "2074936970610987008",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125260043591528862",
+        "name": "平静屋（rc有售）",
+        "pinned_tweet_id": "2119101339561304486",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101285311938797568/8lGOnqme_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 613,
+          "following_count": 43,
+          "like_count": 323,
+          "listed_count": 0,
+          "media_count": 16,
+          "tweet_count": 160
+        },
+        "url": "",
+        "username": "NicoleTravabgk",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

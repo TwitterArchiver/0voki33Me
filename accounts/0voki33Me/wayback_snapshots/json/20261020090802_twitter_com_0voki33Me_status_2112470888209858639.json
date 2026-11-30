@@ -1,0 +1,252 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1641968587102621696",
+    "conversation_id": "2112439882790633759",
+    "created_at": "2026-10-20T09:08:02.000Z",
+    "display_text_range": [
+      12,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-20T10:08:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112470888209858639"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1531874456997863424",
+          "start": 0,
+          "username": "lifeortime"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112470888209858639",
+    "in_reply_to_user_id": "1531874456997863424",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112444244434858070",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@lifeortime 😰"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1641968587102621696",
+        "conversation_id": "2112439882790633759",
+        "created_at": "2026-10-20T09:08:02.000Z",
+        "display_text_range": [
+          12,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T10:08:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112470888209858639"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1531874456997863424",
+              "start": 0,
+              "username": "lifeortime"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112470888209858639",
+        "in_reply_to_user_id": "1531874456997863424",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112444244434858070",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@lifeortime 😰"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1531874456997863424",
+        "conversation_id": "2112439882790633759",
+        "created_at": "2026-10-20T07:22:09.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T08:22:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112444244434858070"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2112444244434858070",
+        "in_reply_to_user_id": "1531874456997863424",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 319,
+          "like_count": 6,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112439882790633759",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "冷知识普瑞巴林在新疆被列为毒品管制"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-04-01T01:00:11.000Z",
+        "description": "只回fo感兴趣的\nNGL https://t.co/Dhfap4dheT\n防炸@0voki33Me2",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 39,
+                "username": "0voki33Me2"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/0voki33me",
+                "end": 36,
+                "expanded_url": "https://ngl.link/0voki33me",
+                "start": 13,
+                "url": "https://t.co/Dhfap4dheT"
+              }
+            ]
+          }
+        },
+        "id": "1641968587102621696",
+        "is_identity_verified": false,
+        "location": "可以叫我静",
+        "most_recent_tweet_id": "2112470888209858639",
+        "name": "4w4y",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1641968587102621696/1771696358",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2025267837263380484/sO1VN491_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 903,
+          "following_count": 842,
+          "like_count": 7776,
+          "listed_count": 0,
+          "media_count": 407,
+          "tweet_count": 7816
+        },
+        "url": "",
+        "username": "0voki33Me",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-06-01T05:45:36.000Z",
+        "description": "绿皮模型工作室，生产一些时尚小垃圾。\n拼多多店铺https://t.co/a5XDFCAfEI\n咸鱼店铺https://t.co/LUW6jCc6wm MF278",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "mobile.yangkeduo.com/mall_page.html…",
+                "end": 47,
+                "expanded_url": "https://mobile.yangkeduo.com/mall_page.html?ps=zlV0G1433a",
+                "start": 24,
+                "url": "https://t.co/a5XDFCAfEI"
+              },
+              {
+                "display_url": "m.tb.cn/h.8FxseST?tk=A…",
+                "end": 75,
+                "expanded_url": "https://m.tb.cn/h.8FxseST?tk=AXXjTPwueCs",
+                "start": 52,
+                "url": "https://t.co/LUW6jCc6wm"
+              }
+            ]
+          }
+        },
+        "id": "1531874456997863424",
+        "is_identity_verified": false,
+        "location": "豌豆射手培育中心",
+        "most_recent_tweet_id": "2112444244434858070",
+        "name": "清月不夜泽",
+        "pinned_tweet_id": "2103433623970140634",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1531874456997863424/1781113120",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2045177151373377536/WYIiopRu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 545,
+          "following_count": 182,
+          "like_count": 15966,
+          "listed_count": 0,
+          "media_count": 102,
+          "tweet_count": 1061
+        },
+        "url": "",
+        "username": "lifeortime",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

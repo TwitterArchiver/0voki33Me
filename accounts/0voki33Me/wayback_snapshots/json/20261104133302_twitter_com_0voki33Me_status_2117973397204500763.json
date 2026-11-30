@@ -1,0 +1,223 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1641968587102621696",
+    "conversation_id": "2117973397204500763",
+    "created_at": "2026-11-04T13:33:02.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T14:33:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117973397204500763"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1208826732234649601",
+          "start": 3,
+          "username": "melncholiee"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117973397204500763",
+    "lang": "pt",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 5157
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117493235841118353",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @melncholiee: alegar que suicidio é egoismo é tao ironico, voce so ta pensando em como as pessoas ao redor sao afetadas, mas nao leva em…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1641968587102621696",
+        "conversation_id": "2117973397204500763",
+        "created_at": "2026-11-04T13:33:02.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T14:33:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117973397204500763"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1208826732234649601",
+              "start": 3,
+              "username": "melncholiee"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117973397204500763",
+        "lang": "pt",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 5157
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117493235841118353",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @melncholiee: alegar que suicidio é egoismo é tao ironico, voce so ta pensando em como as pessoas ao redor sao afetadas, mas nao leva em…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1208826732234649601",
+        "conversation_id": "2117493235841118353",
+        "created_at": "2026-11-03T05:45:03.000Z",
+        "display_text_range": [
+          0,
+          204
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T06:45:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117493235841118353"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2117493235841118353",
+        "lang": "pt",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1007,
+          "impression_count": 160844,
+          "like_count": 20521,
+          "quote_count": 142,
+          "reply_count": 72,
+          "retweet_count": 5157
+        },
+        "reply_settings": "everyone",
+        "text": "alegar que suicidio é egoismo é tao ironico, voce so ta pensando em como as pessoas ao redor sao afetadas, mas nao leva em consideracao em quanta dor alguem precisa sentir pra decidir tirar a propria vida"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-04-01T01:00:11.000Z",
+        "description": "只回fo感兴趣的\nNGL https://t.co/Dhfap4dheT\n防炸@0voki33Me2",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 39,
+                "username": "0voki33Me2"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/0voki33me",
+                "end": 36,
+                "expanded_url": "https://ngl.link/0voki33me",
+                "start": 13,
+                "url": "https://t.co/Dhfap4dheT"
+              }
+            ]
+          }
+        },
+        "id": "1641968587102621696",
+        "is_identity_verified": false,
+        "location": "可以叫我静",
+        "most_recent_tweet_id": "2117973397204500763",
+        "name": "4w4y",
+        "pinned_tweet_id": "2112172734927212678",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1641968587102621696/1771696358",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2025267837263380484/sO1VN491_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 931,
+          "following_count": 732,
+          "like_count": 8079,
+          "listed_count": 0,
+          "media_count": 419,
+          "tweet_count": 8060
+        },
+        "url": "",
+        "username": "0voki33Me",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-12-22T19:08:58.000Z",
+        "description": "absurdist queen",
+        "id": "1208826732234649601",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117826809165480385",
+        "name": "mel",
+        "pinned_tweet_id": "2100702003588641093",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1208826732234649601/1793665111",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2080496387343724544/Z4XKR0mh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1057,
+          "following_count": 638,
+          "like_count": 31091,
+          "listed_count": 2,
+          "media_count": 241,
+          "tweet_count": 13665
+        },
+        "url": "",
+        "username": "melncholiee",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
